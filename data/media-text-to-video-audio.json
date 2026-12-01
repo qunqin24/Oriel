@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T02:27:40.109Z",
+  "fetched_at": "2026-12-01T09:44:13.162Z",
   "tier": "free",
   "data": [
     {
@@ -21,7 +21,7 @@
         "id": "a38daf25-05f7-417a-9d4f-2ebfbab51ae5",
         "name": "Utopai Studios"
       },
-      "elo": 1173,
+      "elo": 1174,
       "ci_95": 12
     },
     {
@@ -32,7 +32,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1164,
+      "elo": 1165,
       "ci_95": 12
     },
     {
@@ -43,7 +43,7 @@
         "id": "8fd60081-cd8e-4838-bd7c-01f705ed7f7e",
         "name": "Video Rebirth"
       },
-      "elo": 1156,
+      "elo": 1158,
       "ci_95": 13
     },
     {
@@ -54,7 +54,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 1154,
+      "elo": 1155,
       "ci_95": 12
     },
     {
@@ -66,6 +66,17 @@
         "name": "Google"
       },
       "elo": 1152,
+      "ci_95": 12
+    },
+    {
+      "id": "a7f0b4bb-703a-4563-a318-c6644415cae9",
+      "name": "FLUX 3 Max",
+      "slug": "flux-3-max",
+      "model_creator": {
+        "id": "d3f67dc4-ba4d-4103-ba79-ee321ca99b40",
+        "name": "Fal"
+      },
+      "elo": 1151,
       "ci_95": 13
     },
     {
@@ -76,18 +87,7 @@
         "id": "319e519d-a916-49f0-8708-ce0b54073a3c",
         "name": "Sand.ai"
       },
-      "elo": 1150,
-      "ci_95": 13
-    },
-    {
-      "id": "a7f0b4bb-703a-4563-a318-c6644415cae9",
-      "name": "FLUX 3 Max",
-      "slug": "flux-3-max",
-      "model_creator": {
-        "id": "d3f67dc4-ba4d-4103-ba79-ee321ca99b40",
-        "name": "Fal"
-      },
-      "elo": 1150,
+      "elo": 1151,
       "ci_95": 13
     },
     {
@@ -109,7 +109,7 @@
         "id": "d3f67dc4-ba4d-4103-ba79-ee321ca99b40",
         "name": "Fal"
       },
-      "elo": 1145,
+      "elo": 1147,
       "ci_95": 13
     },
     {
@@ -120,7 +120,7 @@
         "id": "62cc833b-f55a-4489-bcae-54806d4b04ff",
         "name": "KlingAI"
       },
-      "elo": 1144,
+      "elo": 1145,
       "ci_95": 15
     },
     {
@@ -131,7 +131,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 1138,
+      "elo": 1139,
       "ci_95": 12
     },
     {
@@ -143,7 +143,7 @@
         "name": "Skywork AI"
       },
       "elo": 1136,
-      "ci_95": 13
+      "ci_95": 12
     },
     {
       "id": "b8289cfd-3843-4d4c-a3fb-ec5ae5e752e0",
@@ -153,7 +153,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 1135,
+      "elo": 1136,
       "ci_95": 12
     },
     {
@@ -164,7 +164,7 @@
         "id": "a98e0396-4ef1-4a39-bb12-b004c7590bee",
         "name": "Pruna AI"
       },
-      "elo": 1129,
+      "elo": 1130,
       "ci_95": 13
     },
     {
@@ -176,7 +176,7 @@
         "name": "Google"
       },
       "elo": 1124,
-      "ci_95": 12
+      "ci_95": 11
     },
     {
       "id": "eded0137-413c-4980-9a0f-b3d14607949b",
@@ -186,7 +186,7 @@
         "id": "acea75bb-3f76-4ce0-b168-741a31fcec0a",
         "name": "Pika Art"
       },
-      "elo": 1123,
+      "elo": 1124,
       "ci_95": 13
     },
     {
@@ -208,7 +208,7 @@
         "id": "5db3af1a-e372-4c62-98bd-f6027eeaf990",
         "name": "Sapiens AI"
       },
-      "elo": 1066,
+      "elo": 1067,
       "ci_95": 12
     },
     {
@@ -219,7 +219,7 @@
         "id": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
         "name": "SpaceXAI"
       },
-      "elo": 1051,
+      "elo": 1052,
       "ci_95": 12
     },
     {
@@ -241,7 +241,7 @@
         "id": "319e519d-a916-49f0-8708-ce0b54073a3c",
         "name": "Sand.ai"
       },
-      "elo": 1040,
+      "elo": 1042,
       "ci_95": 12
     },
     {
@@ -252,7 +252,7 @@
         "id": "1942f8d6-ab55-4408-99dd-2f99c70353f6",
         "name": "PixVerse"
       },
-      "elo": 1040,
+      "elo": 1041,
       "ci_95": 15
     },
     {
@@ -274,7 +274,7 @@
         "id": "0ea38458-92d7-45de-a69d-c50bd8277273",
         "name": "Alibaba-ATH"
       },
-      "elo": 1030,
+      "elo": 1031,
       "ci_95": 12
     },
     {
@@ -285,7 +285,7 @@
         "id": "62cc833b-f55a-4489-bcae-54806d4b04ff",
         "name": "KlingAI"
       },
-      "elo": 1016,
+      "elo": 1017,
       "ci_95": 12
     },
     {
@@ -307,7 +307,7 @@
         "id": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
         "name": "SpaceXAI"
       },
-      "elo": 989,
+      "elo": 991,
       "ci_95": 12
     },
     {
@@ -318,7 +318,7 @@
         "id": "1942f8d6-ab55-4408-99dd-2f99c70353f6",
         "name": "PixVerse"
       },
-      "elo": 977,
+      "elo": 976,
       "ci_95": 15
     },
     {
@@ -329,7 +329,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 964,
+      "elo": 965,
       "ci_95": 13
     },
     {
@@ -340,7 +340,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 953,
+      "elo": 955,
       "ci_95": 13
     },
     {
@@ -351,7 +351,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 952,
+      "elo": 954,
       "ci_95": 13
     },
     {
@@ -373,7 +373,7 @@
         "id": "e3a5ba75-0127-45b0-8bcc-2864b8dd404d",
         "name": "Vidu"
       },
-      "elo": 934,
+      "elo": 935,
       "ci_95": 13
     },
     {
@@ -384,7 +384,7 @@
         "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
         "name": "Lightricks"
       },
-      "elo": 932,
+      "elo": 933,
       "ci_95": 13
     },
     {
@@ -395,7 +395,7 @@
         "id": "e3a5ba75-0127-45b0-8bcc-2864b8dd404d",
         "name": "Vidu"
       },
-      "elo": 906,
+      "elo": 907,
       "ci_95": 13
     },
     {
@@ -406,8 +406,8 @@
         "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
         "name": "Lightricks"
       },
-      "elo": 884,
-      "ci_95": 14
+      "elo": 886,
+      "ci_95": 13
     },
     {
       "id": "40f64093-99b7-4e9b-9705-651fc5b436c4",
@@ -417,7 +417,7 @@
         "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
         "name": "Lightricks"
       },
-      "elo": 831,
+      "elo": 832,
       "ci_95": 14
     },
     {
@@ -428,7 +428,7 @@
         "id": "033e3219-6b49-43b4-a86f-b92a63e3ebb2",
         "name": "Creatify"
       },
-      "elo": 828,
+      "elo": 829,
       "ci_95": 15
     }
   ]

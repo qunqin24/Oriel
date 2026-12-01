@@ -1,6 +1,482 @@
 {
-  "generated_at": "2026-11-30T02:27:41.459Z",
+  "generated_at": "2026-12-01T09:44:14.504Z",
   "events": [
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "model": {
+        "id": "095aab44-21a6-4757-8250-124c540bfbd1",
+        "name": "Nemotron 3.5 Bolt E4B (Q4_K_M) (64K Context)",
+        "slug": "nemotron-3-5-bolt-e4b-q4km-64k",
+        "creator": "NVIDIA",
+        "first_seen": "2026-12-01",
+        "last_seen": "2026-12-01"
+      },
+      "intelligence": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "added",
+      "model": {
+        "id": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+        "name": "Step 5",
+        "slug": "step-5",
+        "creator": "StepFun",
+        "first_seen": "2026-12-01",
+        "last_seen": "2026-12-01"
+      },
+      "intelligence": 40.4
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "a83f84b3-473a-4276-9ae1-8909da723159",
+        "name": "DeepSeek R1 0528 (May '25)",
+        "slug": "deepseek-r1",
+        "creator": "DeepSeek",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 1.85,
+      "to": 3
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "a83f84b3-473a-4276-9ae1-8909da723159",
+        "name": "DeepSeek R1 0528 (May '25)",
+        "slug": "deepseek-r1",
+        "creator": "DeepSeek",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 2.75,
+      "to": 3
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "70882ec6-914c-41f0-9754-5e8f75005f77",
+        "name": "Gemma 4 26B A4B (Non-reasoning)",
+        "slug": "gemma-4-26b-a4b-non-reasoning",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.13,
+      "to": 0.115
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "70882ec6-914c-41f0-9754-5e8f75005f77",
+        "name": "Gemma 4 26B A4B (Non-reasoning)",
+        "slug": "gemma-4-26b-a4b-non-reasoning",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 0.4,
+      "to": 0.37
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "name": "Gemma 4 26B A4B (Reasoning)",
+        "slug": "gemma-4-26b-a4b",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.095,
+      "to": 0.09
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "name": "Gemma 4 26B A4B (Reasoning)",
+        "slug": "gemma-4-26b-a4b",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 0.32,
+      "to": 0.3
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "d0aa27aa-4705-4184-9a1d-483b78c9331c",
+        "name": "Gemma 4 31B (Non-reasoning)",
+        "slug": "gemma-4-31b-non-reasoning",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.15,
+      "to": 0.175
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "0081ab31-d10a-44a0-a10d-eee5533fec65",
+        "name": "GLM-4.5V (Non-reasoning)",
+        "slug": "glm-4-5v",
+        "creator": "Z AI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.6,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "0081ab31-d10a-44a0-a10d-eee5533fec65",
+        "name": "GLM-4.5V (Non-reasoning)",
+        "slug": "glm-4-5v",
+        "creator": "Z AI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 1.8,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "3068def4-7270-4c06-a320-6f6a5623d564",
+        "name": "GLM-4.5V (Reasoning)",
+        "slug": "glm-4-5v-reasoning",
+        "creator": "Z AI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.6,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "3068def4-7270-4c06-a320-6f6a5623d564",
+        "name": "GLM-4.5V (Reasoning)",
+        "slug": "glm-4-5v-reasoning",
+        "creator": "Z AI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 1.8,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "c99f3bde-7c08-4de8-bd5c-8ee9123ebffa",
+        "name": "gpt-oss-120b (Low)",
+        "slug": "gpt-oss-120b-low",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.125,
+      "to": 0.15
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "c99f3bde-7c08-4de8-bd5c-8ee9123ebffa",
+        "name": "gpt-oss-120b (Low)",
+        "slug": "gpt-oss-120b-low",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 0.595,
+      "to": 0.6
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "a550ffca-f89e-4381-ade6-a85dc6a1fb4c",
+        "name": "Kimi K2.5 (Reasoning)",
+        "slug": "kimi-k2-5",
+        "creator": "Kimi",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.6,
+      "to": 0.55
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "a550ffca-f89e-4381-ade6-a85dc6a1fb4c",
+        "name": "Kimi K2.5 (Reasoning)",
+        "slug": "kimi-k2-5",
+        "creator": "Kimi",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 3,
+      "to": 2.75
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "739684ba-0f63-4e2a-b4ee-30741c9e9320",
+        "name": "Llama 3.1 Instruct 8B",
+        "slug": "llama-3-1-instruct-8b",
+        "creator": "Meta",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.05,
+      "to": 0.135
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "739684ba-0f63-4e2a-b4ee-30741c9e9320",
+        "name": "Llama 3.1 Instruct 8B",
+        "slug": "llama-3-1-instruct-8b",
+        "creator": "Meta",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 0.08,
+      "to": 0.15
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "976cc8ad-7904-4056-83c5-960181f47d5f",
+        "name": "Llama 3.3 Instruct 70B",
+        "slug": "llama-3-3-instruct-70b",
+        "creator": "Meta",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.65,
+      "to": 0.71
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "adf9a85e-abc3-4f28-937b-db6655cc5238",
+        "name": "Llama 4 Scout",
+        "slug": "llama-4-scout",
+        "creator": "Meta",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.18,
+      "to": 0.185
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "adf9a85e-abc3-4f28-937b-db6655cc5238",
+        "name": "Llama 4 Scout",
+        "slug": "llama-4-scout",
+        "creator": "Meta",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 0.66,
+      "to": 0.68
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "9ca246a7-cf13-42c9-9182-5b5ad6b79026",
+        "name": "MiniMax M1 80k",
+        "slug": "minimax-m1-80k",
+        "creator": "MiniMax",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.55,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "9ca246a7-cf13-42c9-9182-5b5ad6b79026",
+        "name": "MiniMax M1 80k",
+        "slug": "minimax-m1-80k",
+        "creator": "MiniMax",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 2.2,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "76dcf6ef-39ea-4be0-b693-b88da25b4caf",
+        "name": "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)",
+        "slug": "nvidia-nemotron-3-nano-30b-a3b-reasoning",
+        "creator": "NVIDIA",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 0.05,
+      "to": 0.055
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "76dcf6ef-39ea-4be0-b693-b88da25b4caf",
+        "name": "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)",
+        "slug": "nvidia-nemotron-3-nano-30b-a3b-reasoning",
+        "creator": "NVIDIA",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 0.2,
+      "to": 0.22
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "2dad8957-4c16-4e74-bf2d-8b21514e0ae9",
+        "name": "o3-mini",
+        "slug": "o3-mini",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 1.1,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "2dad8957-4c16-4e74-bf2d-8b21514e0ae9",
+        "name": "o3-mini",
+        "slug": "o3-mini",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 4.4,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "076f2674-bc4b-4925-be59-50832eb8c090",
+        "name": "o3-mini (High)",
+        "slug": "o3-mini-high",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 1.1,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "076f2674-bc4b-4925-be59-50832eb8c090",
+        "name": "o3-mini (High)",
+        "slug": "o3-mini-high",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 4.4,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "84b49308-6b93-47aa-a4f6-776ee1a1e8cd",
+        "name": "o4-mini (High)",
+        "slug": "o4-mini",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceIn",
+      "from": 1.1,
+      "to": null
+    },
+    {
+      "date": "2026-12-01",
+      "type": "price",
+      "model": {
+        "id": "84b49308-6b93-47aa-a4f6-776ee1a1e8cd",
+        "name": "o4-mini (High)",
+        "slug": "o4-mini",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-01"
+      },
+      "metric": "priceOut",
+      "from": 4.4,
+      "to": null
+    },
     {
       "date": "2026-11-30",
       "type": "added",
