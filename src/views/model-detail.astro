@@ -215,7 +215,7 @@ const description = `${model.name}${creator ? ` · ${creator}` : ""} — ${dict.
       <p class="max-w-2xl text-[12px] leading-relaxed text-mute">{dict.models.retiredNote}</p>
     </header>
 
-    <section>
+    <section data-domain-evaluations>
       <SectionHead title={dict.model.domainsTitle} />
       <p class="mb-4 max-w-2xl text-[12px] leading-relaxed text-mute">{dict.model.domainsNote}</p>
       {
@@ -235,6 +235,7 @@ const description = `${model.name}${creator ? ` · ${creator}` : ""} — ${dict.
                   ) : (
                     <>
                       <span
+                        data-domain-value={id}
                         class:list={[
                           "figure text-2xl",
                           rank?.rank === 1 ? "text-gold" : "text-fg",

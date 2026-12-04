@@ -12,6 +12,7 @@ import path from "node:path";
 import zlib from "node:zlib";
 import vm from "node:vm";
 import { inspectFrontier } from "./lib/verify-frontier.mjs";
+import { inspectEngineeringValue } from "./lib/verify-domain.mjs";
 
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, "dist");
@@ -248,13 +249,15 @@ console.log("\n【额外】行业评测与评测成本");
     console.log("  · 当日数据里没有工程指数有值的模型，跳过「有值」断言");
   } else {
     const html = read(`models/${withDomain.slug}/index.html`);
-    const value = withDomain.evaluations.artificial_analysis_engineering_index.toFixed(1);
+    const value = withDomain.evaluations.artificial_analysis_engineering_index;
     const slices = sectionsAfter(html, "行业评测");
     check(`有行业分的模型页含「行业评测」(${withDomain.slug})`, slices.length > 0);
+    const zh = inspectEngineeringValue(html, value, "zh");
+    const en = inspectEngineeringValue(read(`en/models/${withDomain.slug}/index.html`), value, "en");
     check(
-      `行业评测区块里渲染了工程指数 ${value}`,
-      slices.some((s) => s.includes(value)),
-      "依赖详情页最终渲染：一位小数"
+      `双语行业评测区块里渲染了工程指数 ${zh.expected}`,
+      zh.ok && en.ok,
+      `zh: ${zh.actual.join(", ") || "缺失"} / ${zh.expected}; en: ${en.actual.join(", ") || "missing"} / ${en.expected}`
     );
   }
 
