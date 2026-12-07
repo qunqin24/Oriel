@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T02:05:31.377Z",
+  "fetched_at": "2026-12-07T02:17:00.546Z",
   "tier": "free",
   "data": [
     {
@@ -129,17 +129,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 996,
-      "ci_95": 20
-    },
-    {
-      "id": "071ca6bd-4931-49a0-9d72-a9f02f675acd",
-      "name": "Stable Audio 3 Medium",
-      "model_creator": {
-        "id": "fae49f90-2280-46b0-b364-40d25eb84564",
-        "name": "Stability.ai"
-      },
-      "elo": 991,
+      "elo": 997,
       "ci_95": 20
     },
     {
@@ -148,6 +138,16 @@
       "model_creator": {
         "id": "e988202c-0f2c-403d-8a90-a7df00a5ce81",
         "name": "Sonauto"
+      },
+      "elo": 991,
+      "ci_95": 20
+    },
+    {
+      "id": "071ca6bd-4931-49a0-9d72-a9f02f675acd",
+      "name": "Stable Audio 3 Medium",
+      "model_creator": {
+        "id": "fae49f90-2280-46b0-b364-40d25eb84564",
+        "name": "Stability.ai"
       },
       "elo": 991,
       "ci_95": 20
@@ -189,7 +189,7 @@
         "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
         "name": "Meta"
       },
-      "elo": 863,
+      "elo": 864,
       "ci_95": 21
     }
   ]
