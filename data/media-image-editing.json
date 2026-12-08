@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T02:17:00.546Z",
+  "fetched_at": "2026-12-08T06:59:38.706Z",
   "tier": "free",
   "data": [
     {
@@ -10,8 +10,8 @@
         "id": "4756ee95-5ddf-45e8-a9d1-075d0e5b5200",
         "name": "Microsoft AI"
       },
-      "elo": 1218,
-      "ci_95": 14
+      "elo": 1217,
+      "ci_95": 13
     },
     {
       "id": "a126a6fd-2f15-4da2-8b9a-700b2973a4e3",
@@ -43,7 +43,7 @@
         "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
         "name": "OpenAI"
       },
-      "elo": 1203,
+      "elo": 1204,
       "ci_95": 11
     },
     {
@@ -54,7 +54,7 @@
         "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
         "name": "OpenAI"
       },
-      "elo": 1187,
+      "elo": 1188,
       "ci_95": 10
     },
     {
@@ -76,7 +76,7 @@
         "id": "4756ee95-5ddf-45e8-a9d1-075d0e5b5200",
         "name": "Microsoft AI"
       },
-      "elo": 1180,
+      "elo": 1179,
       "ci_95": 13
     },
     {
@@ -87,7 +87,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 1171,
+      "elo": 1170,
       "ci_95": 13
     },
     {
@@ -98,7 +98,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 1163,
+      "elo": 1162,
       "ci_95": 13
     },
     {
@@ -109,7 +109,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 1159,
+      "elo": 1158,
       "ci_95": 13
     },
     {
@@ -120,19 +120,8 @@
         "id": "da6aca5c-fe97-453a-b5cb-43de1ac7210b",
         "name": "Krea"
       },
-      "elo": 1155,
+      "elo": 1154,
       "ci_95": 13
-    },
-    {
-      "id": "b6f834da-1ca2-4f4c-a215-158970a058fa",
-      "name": "Nano Banana 2.1",
-      "slug": "nano-banana-2-1",
-      "model_creator": {
-        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
-        "name": "Google"
-      },
-      "elo": 1153,
-      "ci_95": 12
     },
     {
       "id": "5d931c2e-797e-406e-8eb9-83ce18b5710c",
@@ -144,6 +133,17 @@
       },
       "elo": 1152,
       "ci_95": 11
+    },
+    {
+      "id": "b6f834da-1ca2-4f4c-a215-158970a058fa",
+      "name": "Nano Banana 2.1",
+      "slug": "nano-banana-2-1",
+      "model_creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "elo": 1152,
+      "ci_95": 12
     },
     {
       "id": "daa01918-0450-4825-992a-eade1f981683",
@@ -168,17 +168,6 @@
       "ci_95": 12
     },
     {
-      "id": "9b61629e-500e-452f-bfaa-5e3cd11f545d",
-      "name": "H3-Image",
-      "slug": "minimax-h3-image",
-      "model_creator": {
-        "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
-        "name": "MiniMax"
-      },
-      "elo": 1136,
-      "ci_95": 15
-    },
-    {
       "id": "c9e4f0a2-3b7d-4c61-8e29-1f5a6d0b47c3",
       "name": "Seedream 5.0 Pro",
       "slug": "seedream-5-0-pro",
@@ -188,6 +177,17 @@
       },
       "elo": 1135,
       "ci_95": 12
+    },
+    {
+      "id": "9b61629e-500e-452f-bfaa-5e3cd11f545d",
+      "name": "H3-Image",
+      "slug": "minimax-h3-image",
+      "model_creator": {
+        "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+        "name": "MiniMax"
+      },
+      "elo": 1134,
+      "ci_95": 15
     },
     {
       "id": "5c408cba-eb9a-4806-a44c-1d77030e9990",
@@ -219,7 +219,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1128,
+      "elo": 1127,
       "ci_95": 11
     },
     {
@@ -241,7 +241,7 @@
         "id": "4756ee95-5ddf-45e8-a9d1-075d0e5b5200",
         "name": "Microsoft AI"
       },
-      "elo": 1125,
+      "elo": 1124,
       "ci_95": 11
     },
     {
@@ -252,8 +252,8 @@
         "id": "da6aca5c-fe97-453a-b5cb-43de1ac7210b",
         "name": "Krea"
       },
-      "elo": 1124,
-      "ci_95": 13
+      "elo": 1123,
+      "ci_95": 12
     },
     {
       "id": "952cb4e8-6155-45f4-a653-f426669cf80a",
@@ -274,7 +274,7 @@
         "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
         "name": "OpenAI"
       },
-      "elo": 1120,
+      "elo": 1119,
       "ci_95": 12
     },
     {
@@ -322,6 +322,17 @@
       "ci_95": 12
     },
     {
+      "id": "5538a039-fb86-4cd7-a207-4d692f358032",
+      "name": "Qwen-Image-3.0-Pro",
+      "slug": "qwen-image-3-0-pro",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "elo": 1094,
+      "ci_95": 12
+    },
+    {
       "id": "e23a6328-1441-4633-b53c-bb2c40c5a647",
       "name": "MAI-Image-2.5-Flash",
       "slug": "mai-image-2-5-flash",
@@ -330,17 +341,6 @@
         "name": "Microsoft AI"
       },
       "elo": 1094,
-      "ci_95": 12
-    },
-    {
-      "id": "5538a039-fb86-4cd7-a207-4d692f358032",
-      "name": "Qwen-Image-3.0-Pro",
-      "slug": "qwen-image-3-0-pro",
-      "model_creator": {
-        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
-        "name": "Alibaba"
-      },
-      "elo": 1093,
       "ci_95": 12
     },
     {
@@ -384,7 +384,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 1081,
+      "elo": 1082,
       "ci_95": 12
     },
     {
@@ -417,7 +417,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 1071,
+      "elo": 1072,
       "ci_95": 12
     },
     {
@@ -428,7 +428,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 1070,
+      "elo": 1069,
       "ci_95": 12
     },
     {
@@ -439,7 +439,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 1068,
+      "elo": 1067,
       "ci_95": 12
     },
     {
@@ -450,8 +450,8 @@
         "id": "a8b2ac11-1f36-44cb-9e88-383c4e0d749f",
         "name": "Ideogram"
       },
-      "elo": 1067,
-      "ci_95": 14
+      "elo": 1066,
+      "ci_95": 13
     },
     {
       "id": "6c1e28b9-3165-4637-9944-c4b55d634237",
@@ -494,7 +494,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 1057,
+      "elo": 1056,
       "ci_95": 14
     },
     {
@@ -582,7 +582,7 @@
         "id": "a6e9b0b5-766c-4bb1-a72c-e1d6d66b9e81",
         "name": "Apple"
       },
-      "elo": 1038,
+      "elo": 1037,
       "ci_95": 14
     },
     {
@@ -593,7 +593,7 @@
         "id": "a4e5bd55-a6cd-4dcf-8d4a-1d9643cd3826",
         "name": "Tencent"
       },
-      "elo": 1027,
+      "elo": 1026,
       "ci_95": 14
     },
     {
@@ -604,7 +604,7 @@
         "id": "d3f67dc4-ba4d-4103-ba79-ee321ca99b40",
         "name": "Fal"
       },
-      "elo": 1013,
+      "elo": 1012,
       "ci_95": 15
     },
     {
@@ -615,7 +615,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 1012,
+      "elo": 1011,
       "ci_95": 12
     },
     {
@@ -626,7 +626,7 @@
         "id": "d3f67dc4-ba4d-4103-ba79-ee321ca99b40",
         "name": "Fal"
       },
-      "elo": 1007,
+      "elo": 1008,
       "ci_95": 15
     },
     {
@@ -659,7 +659,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 1000,
+      "elo": 1001,
       "ci_95": 12
     },
     {
@@ -692,7 +692,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 995,
+      "elo": 994,
       "ci_95": 15
     },
     {
@@ -703,7 +703,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 992,
+      "elo": 993,
       "ci_95": 15
     },
     {
@@ -758,7 +758,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 968,
+      "elo": 969,
       "ci_95": 15
     },
     {
@@ -769,7 +769,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 965,
+      "elo": 964,
       "ci_95": 16
     },
     {
@@ -784,17 +784,6 @@
       "ci_95": 13
     },
     {
-      "id": "29714890-0638-4648-a1df-3fdc2a4b42fa",
-      "name": "Vidu Q2",
-      "slug": "vidu_vidu_q2",
-      "model_creator": {
-        "id": "e3a5ba75-0127-45b0-8bcc-2864b8dd404d",
-        "name": "Vidu"
-      },
-      "elo": 951,
-      "ci_95": 16
-    },
-    {
       "id": "5eb8a48a-334c-4770-b722-3bf5a1842c12",
       "name": "HiDream-O1-Image",
       "slug": "hidream-o1-image",
@@ -802,8 +791,19 @@
         "id": "040f2c41-5df4-4708-8c77-6a2030be2539",
         "name": "HiDream"
       },
-      "elo": 950,
+      "elo": 951,
       "ci_95": 13
+    },
+    {
+      "id": "29714890-0638-4648-a1df-3fdc2a4b42fa",
+      "name": "Vidu Q2",
+      "slug": "vidu_vidu_q2",
+      "model_creator": {
+        "id": "e3a5ba75-0127-45b0-8bcc-2864b8dd404d",
+        "name": "Vidu"
+      },
+      "elo": 950,
+      "ci_95": 16
     },
     {
       "id": "84727a95-54d0-4237-b629-eae087023171",
@@ -824,7 +824,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 942,
+      "elo": 940,
       "ci_95": 15
     },
     {
@@ -835,7 +835,7 @@
         "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
         "name": "OpenAI"
       },
-      "elo": 939,
+      "elo": 937,
       "ci_95": 16
     },
     {
@@ -858,7 +858,7 @@
         "name": "Bria"
       },
       "elo": 918,
-      "ci_95": 17
+      "ci_95": 16
     },
     {
       "id": "3338f278-fb1f-4727-b9af-d51ae3ab7e36",
@@ -868,7 +868,7 @@
         "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
         "name": "Black Forest Labs"
       },
-      "elo": 910,
+      "elo": 909,
       "ci_95": 17
     },
     {
@@ -879,7 +879,7 @@
         "id": "61d88a80-1fd3-40c8-a6ac-89271d06f704",
         "name": "Meituan"
       },
-      "elo": 896,
+      "elo": 895,
       "ci_95": 17
     },
     {
@@ -890,7 +890,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 895,
+      "elo": 894,
       "ci_95": 17
     },
     {
@@ -912,7 +912,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 883,
+      "elo": 882,
       "ci_95": 17
     },
     {
@@ -934,7 +934,7 @@
         "id": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
         "name": "Z AI"
       },
-      "elo": 824,
+      "elo": 823,
       "ci_95": 19
     },
     {
@@ -956,8 +956,8 @@
         "id": "582174aa-90d5-4a43-9c4d-64dc0af57547",
         "name": "Bytedance"
       },
-      "elo": 775,
-      "ci_95": 22
+      "elo": 776,
+      "ci_95": 21
     },
     {
       "id": "69b78994-95af-4acb-adcb-e59c0ea7d2e4",
@@ -967,8 +967,8 @@
         "id": "040f2c41-5df4-4708-8c77-6a2030be2539",
         "name": "HiDream"
       },
-      "elo": 759,
-      "ci_95": 23
+      "elo": 758,
+      "ci_95": 22
     },
     {
       "id": "82b0716c-d24a-4a19-b09c-dd4366ecdb79",
@@ -978,8 +978,8 @@
         "id": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
         "name": "StepFun"
       },
-      "elo": 581,
-      "ci_95": 36
+      "elo": 584,
+      "ci_95": 35
     }
   ]
 }

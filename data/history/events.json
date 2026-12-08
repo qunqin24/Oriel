@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-07T02:17:01.800Z",
+  "generated_at": "2026-12-08T06:59:46.780Z",
   "events": [
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "model": {
+        "id": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
+        "name": "GLM-5.4 (High)",
+        "slug": "glm-5-4-high",
+        "creator": "Z AI",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08"
+      },
+      "intelligence": 36
+    },
+    {
+      "date": "2026-12-08",
+      "type": "added",
+      "model": {
+        "id": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
+        "name": "GLM-5.4 (Low)",
+        "slug": "glm-5-4-low",
+        "creator": "Z AI",
+        "first_seen": "2026-12-08",
+        "last_seen": "2026-12-08"
+      },
+      "intelligence": 31
+    },
+    {
+      "date": "2026-12-08",
+      "type": "price",
+      "model": {
+        "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+        "name": "Ling 3.2 Flash",
+        "slug": "ling-3-2-flash",
+        "creator": "InclusionAI",
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-08"
+      },
+      "metric": "priceIn",
+      "from": null,
+      "to": 0.075
+    },
+    {
+      "date": "2026-12-08",
+      "type": "price",
+      "model": {
+        "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+        "name": "Ling 3.2 Flash",
+        "slug": "ling-3-2-flash",
+        "creator": "InclusionAI",
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-08"
+      },
+      "metric": "priceOut",
+      "from": null,
+      "to": 0.22
+    },
     {
       "date": "2026-12-07",
       "type": "added",
