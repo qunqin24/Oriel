@@ -1,6 +1,101 @@
 {
-  "generated_at": "2026-12-09T05:19:58.991Z",
+  "generated_at": "2026-12-10T09:13:14.779Z",
   "events": [
+    {
+      "date": "2026-12-10",
+      "type": "added",
+      "model": {
+        "id": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
+        "name": "MiniMax-M4 (High)",
+        "slug": "minimax-m4-high",
+        "creator": "MiniMax",
+        "first_seen": "2026-12-10",
+        "last_seen": "2026-12-10"
+      },
+      "intelligence": 40
+    },
+    {
+      "date": "2026-12-10",
+      "type": "added",
+      "model": {
+        "id": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
+        "name": "MiniMax-M4 (Low)",
+        "slug": "minimax-m4-low",
+        "creator": "MiniMax",
+        "first_seen": "2026-12-10",
+        "last_seen": "2026-12-10"
+      },
+      "intelligence": 40
+    },
+    {
+      "date": "2026-12-10",
+      "type": "added",
+      "model": {
+        "id": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
+        "name": "MiniMax-M4 (Medium)",
+        "slug": "minimax-m4-medium",
+        "creator": "MiniMax",
+        "first_seen": "2026-12-10",
+        "last_seen": "2026-12-10"
+      },
+      "intelligence": 41
+    },
+    {
+      "date": "2026-12-10",
+      "type": "added",
+      "model": {
+        "id": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
+        "name": "MiniMax-M4 (Xhigh)",
+        "slug": "minimax-m4-xhigh",
+        "creator": "MiniMax",
+        "first_seen": "2026-12-10",
+        "last_seen": "2026-12-10"
+      },
+      "intelligence": 42
+    },
+    {
+      "date": "2026-12-10",
+      "type": "added",
+      "model": {
+        "id": "61b01ef1-bf47-428f-927a-9863c1a63598",
+        "name": "Nanbeige4.3-3B",
+        "slug": "nanbeige4-3-3b",
+        "creator": "Nanbeige",
+        "first_seen": "2026-12-10",
+        "last_seen": "2026-12-10"
+      },
+      "intelligence": 15
+    },
+    {
+      "date": "2026-12-10",
+      "type": "price",
+      "model": {
+        "id": "51d0b717-953d-4b44-af61-406c6b7dff39",
+        "name": "Qwen3 VL 30B A3B Instruct",
+        "slug": "qwen3-vl-30b-a3b-instruct",
+        "creator": "Alibaba",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-10"
+      },
+      "metric": "priceIn",
+      "from": 0.35,
+      "to": 0.5
+    },
+    {
+      "date": "2026-12-10",
+      "type": "price",
+      "model": {
+        "id": "51d0b717-953d-4b44-af61-406c6b7dff39",
+        "name": "Qwen3 VL 30B A3B Instruct",
+        "slug": "qwen3-vl-30b-a3b-instruct",
+        "creator": "Alibaba",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-10"
+      },
+      "metric": "priceOut",
+      "from": 0.6,
+      "to": 0.5
+    },
     {
       "date": "2026-12-09",
       "type": "added",
