@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-10T09:13:13.570Z",
+  "fetched_at": "2026-12-11T10:47:23.082Z",
   "tier": "free",
   "data": [
     {
@@ -570,15 +570,6 @@
       "aa_wer_index": 0.0409
     },
     {
-      "id": "69876c64-ae0b-4c20-99ca-520a83e02b61",
-      "name": "Gemini 3.5 Transcribe",
-      "model_creator": {
-        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
-        "name": "Google"
-      },
-      "aa_wer_index": 0.026
-    },
-    {
       "id": "4b9dafcd-ea65-4c83-a712-307307b3e410",
       "name": "Inkling (256K), Thinking Machines",
       "model_creator": {
@@ -631,6 +622,15 @@
         "name": "Zoom"
       },
       "aa_wer_index": 0.0275
+    },
+    {
+      "id": "69876c64-ae0b-4c20-99ca-520a83e02b61",
+      "name": "Gemini 3.5 Transcribe",
+      "model_creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "aa_wer_index": 0.026
     },
     {
       "id": "bd9f32b5-fa42-4b12-8749-3a2c7a711cb5",
@@ -838,6 +838,15 @@
         "name": "Microsoft AI"
       },
       "aa_wer_index": 0.0195
+    },
+    {
+      "id": "c4c44112-5c60-4642-afc1-671257324fbe",
+      "name": "Gemini Transcribe 1",
+      "model_creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "aa_wer_index": 0.0218
     }
   ]
 }

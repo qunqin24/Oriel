@@ -1,6 +1,71 @@
 {
-  "generated_at": "2026-12-10T09:13:14.779Z",
+  "generated_at": "2026-12-11T10:47:24.290Z",
   "events": [
+    {
+      "date": "2026-12-11",
+      "type": "added",
+      "model": {
+        "id": "17ea162c-86d3-46cb-8809-09fbc658e2aa",
+        "name": "MAI Code 2",
+        "slug": "mai-code-2",
+        "creator": "Microsoft",
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-11"
+      },
+      "intelligence": null
+    },
+    {
+      "date": "2026-12-11",
+      "type": "added",
+      "model": {
+        "id": "8b911410-c083-4fc9-99a1-333b89c2bfa8",
+        "name": "MAI Code 2.1 (Max)",
+        "slug": "mai-code-2-1",
+        "creator": "Microsoft",
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-11"
+      },
+      "intelligence": null
+    },
+    {
+      "date": "2026-12-11",
+      "type": "added",
+      "model": {
+        "id": "1a71372e-1a52-40ea-a1c2-6b67b5790700",
+        "name": "Qwen4 35B A3B (High)",
+        "slug": "qwen4-35b-a3b-high",
+        "creator": "Alibaba",
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-11"
+      },
+      "intelligence": 23
+    },
+    {
+      "date": "2026-12-11",
+      "type": "added",
+      "model": {
+        "id": "4151e667-9456-4c94-907f-2526f9dc88af",
+        "name": "Qwen4 35B A3B (Low)",
+        "slug": "qwen4-35b-a3b-low",
+        "creator": "Alibaba",
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-11"
+      },
+      "intelligence": 23
+    },
+    {
+      "date": "2026-12-11",
+      "type": "added",
+      "model": {
+        "id": "d3592abd-9b12-48be-abef-69e77074771c",
+        "name": "Qwen4 35B A3B (Non-reasoning)",
+        "slug": "qwen4-35b-a3b-non-reasoning",
+        "creator": "Alibaba",
+        "first_seen": "2026-12-11",
+        "last_seen": "2026-12-11"
+      },
+      "intelligence": 14
+    },
     {
       "date": "2026-12-10",
       "type": "added",

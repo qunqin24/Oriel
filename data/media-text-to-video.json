@@ -1,18 +1,7 @@
 {
-  "fetched_at": "2026-12-10T09:13:13.570Z",
+  "fetched_at": "2026-12-11T10:47:23.082Z",
   "tier": "free",
   "data": [
-    {
-      "id": "3fcc695a-8e84-463e-8bae-5344f6806853",
-      "name": "MAGI-2",
-      "slug": "magi-2",
-      "model_creator": {
-        "id": "319e519d-a916-49f0-8708-ce0b54073a3c",
-        "name": "Sand.ai"
-      },
-      "elo": 1144,
-      "ci_95": 14
-    },
     {
       "id": "48635dd3-c2f3-400e-b739-49a29c61c0ad",
       "name": "Utopai X",
@@ -25,6 +14,17 @@
       "ci_95": 14
     },
     {
+      "id": "3fcc695a-8e84-463e-8bae-5344f6806853",
+      "name": "MAGI-2",
+      "slug": "magi-2",
+      "model_creator": {
+        "id": "319e519d-a916-49f0-8708-ce0b54073a3c",
+        "name": "Sand.ai"
+      },
+      "elo": 1144,
+      "ci_95": 14
+    },
+    {
       "id": "af7808f7-e0bf-4832-9e2e-65c036899b95",
       "name": "HeyGen Video 1",
       "slug": "heygen-video-1",
@@ -32,7 +32,7 @@
         "id": "42a993bf-a299-4dfa-add5-a90343098244",
         "name": "HeyGen"
       },
-      "elo": 1143,
+      "elo": 1144,
       "ci_95": 13
     },
     {
@@ -43,7 +43,7 @@
         "id": "d3f67dc4-ba4d-4103-ba79-ee321ca99b40",
         "name": "Fal"
       },
-      "elo": 1138,
+      "elo": 1139,
       "ci_95": 14
     },
     {
@@ -53,6 +53,17 @@
       "model_creator": {
         "id": "d3f67dc4-ba4d-4103-ba79-ee321ca99b40",
         "name": "Fal"
+      },
+      "elo": 1138,
+      "ci_95": 14
+    },
+    {
+      "id": "ceee978e-c560-4ba9-9405-f7d390a47709",
+      "name": "Wan 3.0",
+      "slug": "wan-3-0",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
       },
       "elo": 1137,
       "ci_95": 14
@@ -67,17 +78,6 @@
       },
       "elo": 1137,
       "ci_95": 13
-    },
-    {
-      "id": "ceee978e-c560-4ba9-9405-f7d390a47709",
-      "name": "Wan 3.0",
-      "slug": "wan-3-0",
-      "model_creator": {
-        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
-        "name": "Alibaba"
-      },
-      "elo": 1136,
-      "ci_95": 14
     },
     {
       "id": "da987d84-718f-4ac2-a278-518595967b42",
@@ -98,7 +98,7 @@
         "id": "62cc833b-f55a-4489-bcae-54806d4b04ff",
         "name": "KlingAI"
       },
-      "elo": 1117,
+      "elo": 1119,
       "ci_95": 15
     },
     {
@@ -120,8 +120,8 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1114,
-      "ci_95": 15
+      "elo": 1113,
+      "ci_95": 14
     },
     {
       "id": "57913d03-a959-4752-8027-8991612448ed",
@@ -131,7 +131,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 1107,
+      "elo": 1108,
       "ci_95": 14
     },
     {
@@ -153,8 +153,19 @@
         "id": "67b5ce4d-0c81-4edc-b4c3-370acc2df555",
         "name": "Skywork AI"
       },
-      "elo": 1099,
+      "elo": 1100,
       "ci_95": 13
+    },
+    {
+      "id": "b0e23926-7240-4277-8480-b3f12c12251b",
+      "name": "FLUX 3",
+      "slug": "flux-3",
+      "model_creator": {
+        "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
+        "name": "Black Forest Labs"
+      },
+      "elo": 1097,
+      "ci_95": 14
     },
     {
       "id": "eded0137-413c-4980-9a0f-b3d14607949b",
@@ -168,17 +179,6 @@
       "ci_95": 13
     },
     {
-      "id": "b0e23926-7240-4277-8480-b3f12c12251b",
-      "name": "FLUX 3",
-      "slug": "flux-3",
-      "model_creator": {
-        "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
-        "name": "Black Forest Labs"
-      },
-      "elo": 1096,
-      "ci_95": 14
-    },
-    {
       "id": "b8289cfd-3843-4d4c-a3fb-ec5ae5e752e0",
       "name": "Dreamina Seedance 2.0",
       "slug": "seedance-2-0-1080p",
@@ -186,7 +186,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 1088,
+      "elo": 1089,
       "ci_95": 14
     },
     {
@@ -197,7 +197,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 1082,
+      "elo": 1083,
       "ci_95": 15
     },
     {
@@ -208,7 +208,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1073,
+      "elo": 1074,
       "ci_95": 13
     },
     {
@@ -219,7 +219,7 @@
         "id": "5db3af1a-e372-4c62-98bd-f6027eeaf990",
         "name": "Sapiens AI"
       },
-      "elo": 1058,
+      "elo": 1059,
       "ci_95": 14
     },
     {
@@ -230,7 +230,7 @@
         "id": "1942f8d6-ab55-4408-99dd-2f99c70353f6",
         "name": "PixVerse"
       },
-      "elo": 1042,
+      "elo": 1043,
       "ci_95": 15
     },
     {
@@ -241,7 +241,7 @@
         "id": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
         "name": "SpaceXAI"
       },
-      "elo": 1041,
+      "elo": 1042,
       "ci_95": 14
     },
     {
@@ -285,7 +285,7 @@
         "id": "319e519d-a916-49f0-8708-ce0b54073a3c",
         "name": "Sand.ai"
       },
-      "elo": 1009,
+      "elo": 1010,
       "ci_95": 13
     },
     {
@@ -307,7 +307,7 @@
         "id": "62cc833b-f55a-4489-bcae-54806d4b04ff",
         "name": "KlingAI"
       },
-      "elo": 987,
+      "elo": 989,
       "ci_95": 14
     },
     {
@@ -318,7 +318,7 @@
         "id": "1942f8d6-ab55-4408-99dd-2f99c70353f6",
         "name": "PixVerse"
       },
-      "elo": 987,
+      "elo": 986,
       "ci_95": 15
     },
     {
@@ -329,7 +329,7 @@
         "id": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
         "name": "SpaceXAI"
       },
-      "elo": 974,
+      "elo": 973,
       "ci_95": 14
     },
     {
@@ -340,7 +340,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 957,
+      "elo": 956,
       "ci_95": 14
     },
     {
@@ -362,7 +362,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 940,
+      "elo": 939,
       "ci_95": 14
     },
     {
@@ -384,7 +384,7 @@
         "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
         "name": "Lightricks"
       },
-      "elo": 923,
+      "elo": 924,
       "ci_95": 14
     },
     {
@@ -450,7 +450,7 @@
         "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
         "name": "Lightricks"
       },
-      "elo": 833,
+      "elo": 832,
       "ci_95": 15
     },
     {
@@ -483,7 +483,7 @@
         "id": "a98e0396-4ef1-4a39-bb12-b004c7590bee",
         "name": "Pruna AI"
       },
-      "elo": 800,
+      "elo": 799,
       "ci_95": 16
     }
   ]
