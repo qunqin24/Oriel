@@ -1,7 +1,18 @@
 {
-  "fetched_at": "2026-12-11T10:47:23.082Z",
+  "fetched_at": "2026-12-12T10:53:23.833Z",
   "tier": "free",
   "data": [
+    {
+      "id": "d7018295-eeba-4a37-9be0-63d5a60b6070",
+      "name": "Kung Fu Santa Preview",
+      "slug": "kung-fu-santa-preview",
+      "model_creator": {
+        "id": "cf2d7d79-416c-4b66-913c-ab727b2b0984",
+        "name": "Kung Fu Santa"
+      },
+      "elo": 1166,
+      "ci_95": 14
+    },
     {
       "id": "3fcc695a-8e84-463e-8bae-5344f6806853",
       "name": "MAGI-2",

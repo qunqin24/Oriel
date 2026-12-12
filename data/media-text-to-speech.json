@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-11T10:47:23.082Z",
+  "fetched_at": "2026-12-12T10:53:23.833Z",
   "tier": "free",
   "data": [
     {
@@ -450,7 +450,7 @@
         "id": "5f005a90-5f39-4c82-8daf-4039e44384bf",
         "name": "NLPearl"
       },
-      "elo": 1130,
+      "elo": 1131,
       "ci_95": 15
     },
     {
@@ -498,17 +498,6 @@
       "ci_95": 13
     },
     {
-      "id": "06b8f3e3-e4fe-4cf7-9774-30816972bb59",
-      "name": "Chatterbox HD",
-      "slug": "chatterbox-hd",
-      "model_creator": {
-        "id": "cca8a754-6c73-4b9f-aaad-aa10f0adb8e4",
-        "name": "Resemble AI"
-      },
-      "elo": 1111,
-      "ci_95": 11
-    },
-    {
       "id": "fd453d8f-75f5-45b4-84ba-47cfd5ca2a93",
       "name": "Simba 3.0",
       "slug": "simba-3-0",
@@ -518,6 +507,17 @@
       },
       "elo": 1110,
       "ci_95": 10
+    },
+    {
+      "id": "06b8f3e3-e4fe-4cf7-9774-30816972bb59",
+      "name": "Chatterbox HD",
+      "slug": "chatterbox-hd",
+      "model_creator": {
+        "id": "cca8a754-6c73-4b9f-aaad-aa10f0adb8e4",
+        "name": "Resemble AI"
+      },
+      "elo": 1110,
+      "ci_95": 11
     },
     {
       "id": "4a2776b8-a0c6-42f2-8ebe-db364f1ddf13",
@@ -637,7 +637,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1086,
+      "elo": 1087,
       "ci_95": 11
     },
     {
@@ -707,17 +707,6 @@
       "ci_95": 10
     },
     {
-      "id": "99365f44-415e-4ff2-94c9-59b8b2ec5847",
-      "name": "GPT-Realtime-2",
-      "slug": "gpt-realtime-2",
-      "model_creator": {
-        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
-        "name": "OpenAI"
-      },
-      "elo": 1069,
-      "ci_95": 11
-    },
-    {
       "id": "2b5bb443-e32e-4cb4-a9f2-918c00210211",
       "name": "Journey",
       "slug": "journey",
@@ -727,6 +716,17 @@
       },
       "elo": 1069,
       "ci_95": 12
+    },
+    {
+      "id": "99365f44-415e-4ff2-94c9-59b8b2ec5847",
+      "name": "GPT-Realtime-2",
+      "slug": "gpt-realtime-2",
+      "model_creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI"
+      },
+      "elo": 1069,
+      "ci_95": 11
     },
     {
       "id": "4ef13968-15ee-4311-a6d1-685f015b0717",
@@ -879,7 +879,7 @@
         "id": "fccade0c-ac6f-4c87-9c6e-59957a1e93b9",
         "name": "async"
       },
-      "elo": 1042,
+      "elo": 1041,
       "ci_95": 11
     },
     {

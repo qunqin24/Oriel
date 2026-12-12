@@ -1,6 +1,140 @@
 {
-  "generated_at": "2026-12-11T10:47:24.290Z",
+  "generated_at": "2026-12-12T10:53:24.638Z",
   "events": [
+    {
+      "date": "2026-12-12",
+      "type": "added",
+      "model": {
+        "id": "ebc6fe75-1350-43c7-b456-63c3a959bdee",
+        "name": "Beam 2.0 (Pre-RL Checkpoint)",
+        "slug": "reflection-beam-2-0-pre-rl-checkpoint",
+        "creator": "Reflection",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-12"
+      },
+      "intelligence": 31
+    },
+    {
+      "date": "2026-12-12",
+      "type": "added",
+      "model": {
+        "id": "76111b32-7646-4ecc-8b47-441b4cac4103",
+        "name": "GPT-6.3 Astra (High)",
+        "slug": "gpt-6-3-astra-high",
+        "creator": "OpenAI",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-12"
+      },
+      "intelligence": 61
+    },
+    {
+      "date": "2026-12-12",
+      "type": "added",
+      "model": {
+        "id": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
+        "name": "GPT-6.3 Astra (Low)",
+        "slug": "gpt-6-3-astra-low",
+        "creator": "OpenAI",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-12"
+      },
+      "intelligence": 43
+    },
+    {
+      "date": "2026-12-12",
+      "type": "added",
+      "model": {
+        "id": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+        "name": "GPT-6.3 Astra (Max)",
+        "slug": "gpt-6-3-astra",
+        "creator": "OpenAI",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-12"
+      },
+      "intelligence": 64
+    },
+    {
+      "date": "2026-12-12",
+      "type": "added",
+      "model": {
+        "id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+        "name": "GPT-6.3 Astra (Medium)",
+        "slug": "gpt-6-3-astra-medium",
+        "creator": "OpenAI",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-12"
+      },
+      "intelligence": 57
+    },
+    {
+      "date": "2026-12-12",
+      "type": "added",
+      "model": {
+        "id": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+        "name": "GPT-6.3 Astra (Persistent)",
+        "slug": "gpt-6-3-astra-persistent",
+        "creator": "OpenAI",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-12"
+      },
+      "intelligence": 63
+    },
+    {
+      "date": "2026-12-12",
+      "type": "added",
+      "model": {
+        "id": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+        "name": "GPT-6.3 Astra (Xhigh)",
+        "slug": "gpt-6-3-astra-xhigh",
+        "creator": "OpenAI",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-12"
+      },
+      "intelligence": 62
+    },
+    {
+      "date": "2026-12-12",
+      "type": "added",
+      "model": {
+        "id": "3ce3af31-cf8d-4d1e-ab9a-d15ea6d354fc",
+        "name": "Nex N3-Flash-Preview (max)",
+        "slug": "nex-n3-flash-preview",
+        "creator": "MOSS AI",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-12"
+      },
+      "intelligence": 30
+    },
+    {
+      "date": "2026-12-12",
+      "type": "price",
+      "model": {
+        "id": "c99f3bde-7c08-4de8-bd5c-8ee9123ebffa",
+        "name": "gpt-oss-120b (Low)",
+        "slug": "gpt-oss-120b-low",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-12"
+      },
+      "metric": "priceIn",
+      "from": 0.15,
+      "to": 0.13
+    },
+    {
+      "date": "2026-12-12",
+      "type": "price",
+      "model": {
+        "id": "c99f3bde-7c08-4de8-bd5c-8ee9123ebffa",
+        "name": "gpt-oss-120b (Low)",
+        "slug": "gpt-oss-120b-low",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-12"
+      },
+      "metric": "priceOut",
+      "from": 0.6,
+      "to": 0.59
+    },
     {
       "date": "2026-12-11",
       "type": "added",
