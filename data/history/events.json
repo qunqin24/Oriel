@@ -1,6 +1,111 @@
 {
-  "generated_at": "2026-12-14T09:22:28.978Z",
+  "generated_at": "2026-12-15T15:16:23.129Z",
   "events": [
+    {
+      "date": "2026-12-15",
+      "type": "price",
+      "model": {
+        "id": "bc26bfdb-4923-4442-a6ca-e77392923581",
+        "name": "GPT-5 mini (Minimal)",
+        "slug": "gpt-5-mini-minimal",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-15"
+      },
+      "metric": "priceIn",
+      "from": 0.25,
+      "to": null
+    },
+    {
+      "date": "2026-12-15",
+      "type": "price",
+      "model": {
+        "id": "bc26bfdb-4923-4442-a6ca-e77392923581",
+        "name": "GPT-5 mini (Minimal)",
+        "slug": "gpt-5-mini-minimal",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-15"
+      },
+      "metric": "priceOut",
+      "from": 2,
+      "to": null
+    },
+    {
+      "date": "2026-12-15",
+      "type": "price",
+      "model": {
+        "id": "05e45a36-b5c6-47a1-8adb-9ddc19add5b3",
+        "name": "GPT-5 nano (Minimal)",
+        "slug": "gpt-5-nano-minimal",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-15"
+      },
+      "metric": "priceIn",
+      "from": 0.05,
+      "to": null
+    },
+    {
+      "date": "2026-12-15",
+      "type": "price",
+      "model": {
+        "id": "05e45a36-b5c6-47a1-8adb-9ddc19add5b3",
+        "name": "GPT-5 nano (Minimal)",
+        "slug": "gpt-5-nano-minimal",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-15"
+      },
+      "metric": "priceOut",
+      "from": 0.4,
+      "to": null
+    },
+    {
+      "date": "2026-12-15",
+      "type": "price",
+      "model": {
+        "id": "16c5b637-8bce-4252-81f2-1b87a36a4e4c",
+        "name": "o3",
+        "slug": "o3",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-15"
+      },
+      "metric": "priceIn",
+      "from": 2,
+      "to": null
+    },
+    {
+      "date": "2026-12-15",
+      "type": "price",
+      "model": {
+        "id": "16c5b637-8bce-4252-81f2-1b87a36a4e4c",
+        "name": "o3",
+        "slug": "o3",
+        "creator": "OpenAI",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-15"
+      },
+      "metric": "priceOut",
+      "from": 8,
+      "to": null
+    },
+    {
+      "date": "2026-12-15",
+      "type": "score",
+      "model": {
+        "id": "feb02d3b-ff8d-4ed4-b165-13f8d4a7192c",
+        "name": "Gemma 4 12B (Reasoning)",
+        "slug": "gemma-4-12b",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-15"
+      },
+      "metric": "intelligence",
+      "from": null,
+      "to": 3
+    },
     {
       "date": "2026-12-12",
       "type": "added",

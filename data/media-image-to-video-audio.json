@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T09:22:27.875Z",
+  "fetched_at": "2026-12-15T15:16:21.900Z",
   "tier": "free",
   "data": [
     {
@@ -15,11 +15,11 @@
     },
     {
       "id": "c624ed63-f983-452a-8cff-cda3d566687b",
-      "name": "Kung Fu Santa Preview",
-      "slug": "kung-fu-santa-preview",
+      "name": "PixVerse V7",
+      "slug": "pixverse-v7",
       "model_creator": {
-        "id": "cf2d7d79-416c-4b66-913c-ab727b2b0984",
-        "name": "Kung Fu Santa"
+        "id": "1942f8d6-ab55-4408-99dd-2f99c70353f6",
+        "name": "PixVerse"
       },
       "elo": 1186,
       "ci_95": 13
@@ -45,6 +45,17 @@
       },
       "elo": 1156,
       "ci_95": 12
+    },
+    {
+      "id": "332b987c-6a2a-4c65-a67c-d75724e6256f",
+      "name": "Bach 1.0 Pro",
+      "slug": "bach-1-0-pro",
+      "model_creator": {
+        "id": "8fd60081-cd8e-4838-bd7c-01f705ed7f7e",
+        "name": "Video Rebirth"
+      },
+      "elo": 1151,
+      "ci_95": 13
     },
     {
       "id": "48635dd3-c2f3-400e-b739-49a29c61c0ad",
@@ -254,6 +265,17 @@
       },
       "elo": 1065,
       "ci_95": 12
+    },
+    {
+      "id": "9e606178-a9cc-4bc1-bd91-6ff497d8f4de",
+      "name": "FLUX 3.1 (Quality)",
+      "slug": "flux-3-1-quality",
+      "model_creator": {
+        "id": "d427ad30-eba3-4945-857a-4eb0ead82e87",
+        "name": "Black Forest Labs"
+      },
+      "elo": 1063,
+      "ci_95": 15
     },
     {
       "id": "0c062f7b-ef60-484b-b9a6-8f5b6abeee49",

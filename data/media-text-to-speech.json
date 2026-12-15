@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T09:22:27.875Z",
+  "fetched_at": "2026-12-15T15:16:21.900Z",
   "tier": "free",
   "data": [
     {
@@ -43,7 +43,7 @@
         "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
         "name": "Fish Audio"
       },
-      "elo": 1337,
+      "elo": 1339,
       "ci_95": 19
     },
     {
@@ -58,17 +58,6 @@
       "ci_95": 15
     },
     {
-      "id": "d03dbdcb-d7b8-4bc9-aa3e-90a9e6cb43be",
-      "name": "Sonic 3.6",
-      "slug": "sonic-3-6",
-      "model_creator": {
-        "id": "1fa5b287-d75e-4268-a1c1-c04c0a9e512a",
-        "name": "Cartesia"
-      },
-      "elo": 1296,
-      "ci_95": 12
-    },
-    {
       "id": "f65ccaf3-a765-4f09-9813-acbac77de69e",
       "name": "Simba 3.5",
       "slug": "simba-3-5",
@@ -78,6 +67,17 @@
       },
       "elo": 1296,
       "ci_95": 14
+    },
+    {
+      "id": "d03dbdcb-d7b8-4bc9-aa3e-90a9e6cb43be",
+      "name": "Sonic 3.6",
+      "slug": "sonic-3-6",
+      "model_creator": {
+        "id": "1fa5b287-d75e-4268-a1c1-c04c0a9e512a",
+        "name": "Cartesia"
+      },
+      "elo": 1296,
+      "ci_95": 12
     },
     {
       "id": "e4a3c98a-0ac3-4039-a189-a820368ec76c",
@@ -98,7 +98,7 @@
         "id": "000cfce6-a1fa-478d-a83c-16a4928d91cf",
         "name": "Smallest.ai"
       },
-      "elo": 1282,
+      "elo": 1281,
       "ci_95": 13
     },
     {
@@ -109,7 +109,7 @@
         "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
         "name": "Fish Audio"
       },
-      "elo": 1280,
+      "elo": 1281,
       "ci_95": 14
     },
     {
@@ -186,7 +186,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1219,
+      "elo": 1220,
       "ci_95": 10
     },
     {
@@ -241,19 +241,8 @@
         "id": "4fb0e648-ff21-4fe3-909b-290fba140579",
         "name": "AssemblyAI"
       },
-      "elo": 1207,
+      "elo": 1206,
       "ci_95": 13
-    },
-    {
-      "id": "49285d46-f230-416c-aa92-6322c9f60629",
-      "name": "Eleven v3",
-      "slug": "eleven-v3",
-      "model_creator": {
-        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
-        "name": "ElevenLabs"
-      },
-      "elo": 1197,
-      "ci_95": 10
     },
     {
       "id": "bddcb936-9715-4242-a936-510d8f276e4c",
@@ -262,6 +251,17 @@
       "model_creator": {
         "id": "1fa5b287-d75e-4268-a1c1-c04c0a9e512a",
         "name": "Cartesia"
+      },
+      "elo": 1197,
+      "ci_95": 10
+    },
+    {
+      "id": "49285d46-f230-416c-aa92-6322c9f60629",
+      "name": "Eleven v3",
+      "slug": "eleven-v3",
+      "model_creator": {
+        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
+        "name": "ElevenLabs"
       },
       "elo": 1197,
       "ci_95": 10
@@ -307,7 +307,7 @@
         "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
         "name": "Fish Audio"
       },
-      "elo": 1176,
+      "elo": 1175,
       "ci_95": 12
     },
     {
@@ -318,7 +318,7 @@
         "id": "501421c0-4870-4151-b8c0-fa31662a0b7e",
         "name": "Ant Group"
       },
-      "elo": 1175,
+      "elo": 1174,
       "ci_95": 12
     },
     {
@@ -373,7 +373,7 @@
         "id": "b4f8bea1-3777-4cfb-a062-0487d3ea1de6",
         "name": "Murf AI"
       },
-      "elo": 1157,
+      "elo": 1158,
       "ci_95": 11
     },
     {
@@ -395,7 +395,7 @@
         "id": "b4f8bea1-3777-4cfb-a062-0487d3ea1de6",
         "name": "Murf AI"
       },
-      "elo": 1153,
+      "elo": 1151,
       "ci_95": 14
     },
     {
@@ -494,8 +494,8 @@
         "id": "de9fca17-0f5d-4dbe-9ce3-1cb835a3721d",
         "name": "SILMA AI"
       },
-      "elo": 1112,
-      "ci_95": 13
+      "elo": 1113,
+      "ci_95": 12
     },
     {
       "id": "fd453d8f-75f5-45b4-84ba-47cfd5ca2a93",
@@ -806,23 +806,23 @@
       "ci_95": 12
     },
     {
-      "id": "77d660c1-f881-41ab-9982-167e09938218",
-      "name": "Flux TTS",
-      "slug": "flux-tts",
-      "model_creator": {
-        "id": "e89cf922-cec7-4064-a472-c439f5a04da9",
-        "name": "Deepgram"
-      },
-      "elo": 1050,
-      "ci_95": 12
-    },
-    {
       "id": "abdcf494-6c73-4574-ade9-6672cdb21936",
       "name": "MiMo-V2.5-TTS",
       "slug": "mimo-v2-5-tts",
       "model_creator": {
         "id": "5147c8b4-61d5-4070-9324-8adf8aa144c2",
         "name": "Xiaomi"
+      },
+      "elo": 1050,
+      "ci_95": 12
+    },
+    {
+      "id": "77d660c1-f881-41ab-9982-167e09938218",
+      "name": "Flux TTS",
+      "slug": "flux-tts",
+      "model_creator": {
+        "id": "e89cf922-cec7-4064-a472-c439f5a04da9",
+        "name": "Deepgram"
       },
       "elo": 1049,
       "ci_95": 12
@@ -835,7 +835,7 @@
         "id": "2f5ee776-6f01-4c17-8ce2-335e235f45f8",
         "name": "Rime"
       },
-      "elo": 1049,
+      "elo": 1048,
       "ci_95": 11
     },
     {
@@ -890,7 +890,7 @@
         "id": "a6194e19-3b44-47d8-97b8-7eb2564c5b91",
         "name": "Hume AI"
       },
-      "elo": 1040,
+      "elo": 1039,
       "ci_95": 11
     },
     {
@@ -912,7 +912,7 @@
         "id": "000cfce6-a1fa-478d-a83c-16a4928d91cf",
         "name": "Smallest.ai"
       },
-      "elo": 1034,
+      "elo": 1035,
       "ci_95": 12
     },
     {
@@ -956,8 +956,8 @@
         "id": "3ab10c2e-eaa1-472e-b59c-d79818a52469",
         "name": "Bland AI"
       },
-      "elo": 1030,
-      "ci_95": 12
+      "elo": 1031,
+      "ci_95": 11
     },
     {
       "id": "c8c8fcf1-03cb-4b63-a6c9-d72cab227b3f",
@@ -1000,7 +1000,7 @@
         "id": "bf5e5871-bb86-4c30-8485-681169debc31",
         "name": "Krafton"
       },
-      "elo": 1006,
+      "elo": 1005,
       "ci_95": 12
     },
     {
@@ -1048,17 +1048,6 @@
       "ci_95": 13
     },
     {
-      "id": "55912533-f2de-48e4-8318-990c435f1401",
-      "name": "Neuphonic TTS",
-      "slug": "neuphonic",
-      "model_creator": {
-        "id": "184db8d5-b310-4f56-b5fc-d600f42146f3",
-        "name": "Neuphonic"
-      },
-      "elo": 942,
-      "ci_95": 14
-    },
-    {
       "id": "f05bc243-0723-4f05-aa19-31341d8f2677",
       "name": "Qwen3 TTS Flash",
       "slug": "qwen3-tts-flash",
@@ -1066,7 +1055,18 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 942,
+      "elo": 941,
+      "ci_95": 14
+    },
+    {
+      "id": "55912533-f2de-48e4-8318-990c435f1401",
+      "name": "Neuphonic TTS",
+      "slug": "neuphonic",
+      "model_creator": {
+        "id": "184db8d5-b310-4f56-b5fc-d600f42146f3",
+        "name": "Neuphonic"
+      },
+      "elo": 941,
       "ci_95": 14
     },
     {
@@ -1209,7 +1209,7 @@
         "id": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
         "name": "Amazon"
       },
-      "elo": 827,
+      "elo": 826,
       "ci_95": 16
     }
   ]

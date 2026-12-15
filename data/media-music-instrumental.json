@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T09:22:27.875Z",
+  "fetched_at": "2026-12-15T15:16:21.900Z",
   "tier": "free",
   "data": [
     {
@@ -9,7 +9,7 @@
         "id": "30bf1911-2cd9-4bce-a179-009b174196fc",
         "name": "Suno"
       },
-      "elo": 1143,
+      "elo": 1145,
       "ci_95": 19
     },
     {
@@ -19,7 +19,7 @@
         "id": "30bf1911-2cd9-4bce-a179-009b174196fc",
         "name": "Suno"
       },
-      "elo": 1107,
+      "elo": 1108,
       "ci_95": 19
     },
     {
@@ -29,7 +29,7 @@
         "id": "129097a7-4b31-4f07-9482-91fb1814f1d0",
         "name": "Mureka"
       },
-      "elo": 1081,
+      "elo": 1082,
       "ci_95": 19
     },
     {
@@ -49,8 +49,8 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1073,
-      "ci_95": 19
+      "elo": 1072,
+      "ci_95": 18
     },
     {
       "id": "0fc68799-de19-4991-a482-315ab880803f",
@@ -59,7 +59,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1069,
+      "elo": 1070,
       "ci_95": 19
     },
     {
@@ -80,7 +80,7 @@
         "name": "ElevenLabs"
       },
       "elo": 1010,
-      "ci_95": 19
+      "ci_95": 18
     },
     {
       "id": "98dc646f-b053-436d-82e6-d715f950cf36",
@@ -89,22 +89,12 @@
         "id": "fae49f90-2280-46b0-b364-40d25eb84564",
         "name": "Stability.ai"
       },
-      "elo": 1006,
+      "elo": 1005,
       "ci_95": 19
     },
     {
       "id": "50494c8c-2099-41a3-a988-e0961b77f0ec",
       "name": "MiniMax Music 2.5+",
-      "model_creator": {
-        "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
-        "name": "MiniMax"
-      },
-      "elo": 1000,
-      "ci_95": 19
-    },
-    {
-      "id": "2fbed20c-1a4e-4049-8b23-ec6b21208790",
-      "name": "MiniMax Music 2.6",
       "model_creator": {
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
@@ -133,6 +123,16 @@
       "ci_95": 19
     },
     {
+      "id": "2fbed20c-1a4e-4049-8b23-ec6b21208790",
+      "name": "MiniMax Music 2.6",
+      "model_creator": {
+        "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
+        "name": "MiniMax"
+      },
+      "elo": 998,
+      "ci_95": 19
+    },
+    {
       "id": "071ca6bd-4931-49a0-9d72-a9f02f675acd",
       "name": "Stable Audio 3 Medium",
       "model_creator": {
@@ -149,7 +149,7 @@
         "id": "e988202c-0f2c-403d-8a90-a7df00a5ce81",
         "name": "Sonauto"
       },
-      "elo": 989,
+      "elo": 988,
       "ci_95": 19
     },
     {
@@ -159,7 +159,7 @@
         "id": "fae49f90-2280-46b0-b364-40d25eb84564",
         "name": "Stability.ai"
       },
-      "elo": 982,
+      "elo": 983,
       "ci_95": 19
     },
     {
@@ -169,7 +169,7 @@
         "id": "fae49f90-2280-46b0-b364-40d25eb84564",
         "name": "Stability.ai"
       },
-      "elo": 942,
+      "elo": 941,
       "ci_95": 19
     },
     {
@@ -179,8 +179,8 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 918,
-      "ci_95": 20
+      "elo": 920,
+      "ci_95": 19
     },
     {
       "id": "ee2e7e87-4130-4c63-ab1a-97d3b17e7e3c",
@@ -190,7 +190,7 @@
         "name": "Meta"
       },
       "elo": 861,
-      "ci_95": 21
+      "ci_95": 20
     }
   ]
 }

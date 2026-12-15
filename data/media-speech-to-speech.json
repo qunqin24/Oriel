@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T09:22:27.875Z",
+  "fetched_at": "2026-12-15T15:16:21.900Z",
   "tier": "free",
   "data": [
     {
@@ -589,6 +589,18 @@
       "bba_score": 0.979,
       "fdb_score": 0.956,
       "tau_voice_score": 0.793
+    },
+    {
+      "id": "b222bda9-194d-46c5-9ecb-06195bfd0590",
+      "name": "Realtime1-Mini",
+      "slug": "fish-audio-realtime-1-mini",
+      "model_creator": {
+        "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
+        "name": "Fish Audio"
+      },
+      "bba_score": 0.997,
+      "fdb_score": null,
+      "tau_voice_score": 0.807
     },
     {
       "id": "c7fd347d-e927-479e-82d9-ab681e225fd2",
