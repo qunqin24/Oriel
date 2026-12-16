@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-15T15:16:23.129Z",
+  "generated_at": "2026-12-16T09:26:37.231Z",
   "events": [
+    {
+      "date": "2026-12-16",
+      "type": "added",
+      "model": {
+        "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+        "name": "DeepSeek V4.1 Flash 1214 (Max)",
+        "slug": "deepseek-v4-1-flash",
+        "creator": "DeepSeek",
+        "first_seen": "2026-12-16",
+        "last_seen": "2026-12-16"
+      },
+      "intelligence": 41
+    },
+    {
+      "date": "2026-12-16",
+      "type": "price",
+      "model": {
+        "id": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+        "name": "Gemma 4 26B A4B (Reasoning)",
+        "slug": "gemma-4-26b-a4b",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-16"
+      },
+      "metric": "priceIn",
+      "from": 0.09,
+      "to": 0.08
+    },
     {
       "date": "2026-12-15",
       "type": "price",
