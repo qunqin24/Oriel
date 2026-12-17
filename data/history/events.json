@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-16T09:26:37.231Z",
+  "generated_at": "2026-12-17T01:43:11.869Z",
   "events": [
+    {
+      "date": "2026-12-17",
+      "type": "price",
+      "model": {
+        "id": "d0aa27aa-4705-4184-9a1d-483b78c9331c",
+        "name": "Gemma 4 31B (Non-reasoning)",
+        "slug": "gemma-4-31b-non-reasoning",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-17"
+      },
+      "metric": "priceIn",
+      "from": 0.17,
+      "to": 0.15
+    },
+    {
+      "date": "2026-12-17",
+      "type": "price",
+      "model": {
+        "id": "59e22326-1bca-4432-a5fa-147fbe8854e7",
+        "name": "Mistral Medium 3",
+        "slug": "mistral-medium-3",
+        "creator": "Mistral",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-17"
+      },
+      "metric": "priceIn",
+      "from": 0.4,
+      "to": null
+    },
+    {
+      "date": "2026-12-17",
+      "type": "price",
+      "model": {
+        "id": "59e22326-1bca-4432-a5fa-147fbe8854e7",
+        "name": "Mistral Medium 3",
+        "slug": "mistral-medium-3",
+        "creator": "Mistral",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-17"
+      },
+      "metric": "priceOut",
+      "from": 2,
+      "to": null
+    },
     {
       "date": "2026-12-16",
       "type": "added",

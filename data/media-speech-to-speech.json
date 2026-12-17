@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T09:26:35.848Z",
+  "fetched_at": "2026-12-17T01:43:10.590Z",
   "tier": "free",
   "data": [
     {
@@ -613,6 +613,30 @@
       "bba_score": 0.97,
       "fdb_score": null,
       "tau_voice_score": 0.449
+    },
+    {
+      "id": "052724c5-88b7-4445-b6e2-484ddcb0b56b",
+      "name": "Gemini Live 1 (High)",
+      "slug": "lucid-chatter-high",
+      "model_creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "bba_score": 0.969,
+      "fdb_score": 0.962,
+      "tau_voice_score": 0.869
+    },
+    {
+      "id": "3b400008-e640-4ecc-8c7d-20ae0e3d243c",
+      "name": "Gemini Live Duplex 1 (Medium)",
+      "slug": "fluid-chatter-medium",
+      "model_creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "bba_score": 0.983,
+      "fdb_score": 0.952,
+      "tau_voice_score": 0.847
     }
   ]
 }
