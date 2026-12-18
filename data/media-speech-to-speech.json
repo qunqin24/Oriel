@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T01:43:10.590Z",
+  "fetched_at": "2026-12-18T00:13:50.067Z",
   "tier": "free",
   "data": [
     {
@@ -625,6 +625,18 @@
       "bba_score": 0.969,
       "fdb_score": 0.962,
       "tau_voice_score": 0.869
+    },
+    {
+      "id": "15a8aa98-0e2b-4706-8323-7fa4573afc26",
+      "name": "Muse Realtime Voice",
+      "slug": "meta-muse-realtime-voice-1-0-qmc4qp1h",
+      "model_creator": {
+        "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
+        "name": "Meta"
+      },
+      "bba_score": 0.984,
+      "fdb_score": 0.943,
+      "tau_voice_score": 0.838
     },
     {
       "id": "3b400008-e640-4ecc-8c7d-20ae0e3d243c",

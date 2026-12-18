@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-17T01:43:11.869Z",
+  "generated_at": "2026-12-18T00:13:51.583Z",
   "events": [
+    {
+      "date": "2026-12-18",
+      "type": "added",
+      "model": {
+        "id": "44cb7922-27b5-4333-b054-108e6178a519",
+        "name": "Mistral 5 Flash (Max)",
+        "slug": "mistral-5-0-flash",
+        "creator": "Mistral",
+        "first_seen": "2026-12-18",
+        "last_seen": "2026-12-18"
+      },
+      "intelligence": 40
+    },
+    {
+      "date": "2026-12-18",
+      "type": "added",
+      "model": {
+        "id": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "name": "Mistral 5 Nano (Max)",
+        "slug": "mistral-5-0-nano",
+        "creator": "Mistral",
+        "first_seen": "2026-12-18",
+        "last_seen": "2026-12-18"
+      },
+      "intelligence": 36
+    },
     {
       "date": "2026-12-17",
       "type": "price",
