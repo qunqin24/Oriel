@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T00:07:26.743Z",
+  "fetched_at": "2026-12-19T23:44:20.577Z",
   "tier": "free",
   "data": [
     {
@@ -496,6 +496,17 @@
       },
       "elo": 1123,
       "ci_95": 12
+    },
+    {
+      "id": "0b350710-2765-4d69-83d6-1b9b1ca2ab42",
+      "name": "AssemblyAI-TTS-1.1",
+      "slug": "assemblyai-tts-1-1",
+      "model_creator": {
+        "id": "4fb0e648-ff21-4fe3-909b-290fba140579",
+        "name": "AssemblyAI"
+      },
+      "elo": 1115,
+      "ci_95": 14
     },
     {
       "id": "ae30f7ac-a820-4e67-beb1-93d50b5985bf",
