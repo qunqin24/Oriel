@@ -1,6 +1,183 @@
 {
-  "generated_at": "2026-12-18T00:13:51.583Z",
+  "generated_at": "2026-12-19T00:07:28.057Z",
   "events": [
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+        "name": "DeepSeek V4.1 Flash 1214 (High)",
+        "slug": "deepseek-v4-1-flash-1214-high",
+        "creator": "DeepSeek",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": 36
+    },
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
+        "name": "Gemini Helium (High)",
+        "slug": "gemini-helium-high",
+        "creator": "Google",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": 50
+    },
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "497fca04-bd63-40c4-a28f-346bbe8d57fe",
+        "name": "Gemini Helium (Low)",
+        "slug": "gemini-helium-low",
+        "creator": "Google",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": 25
+    },
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
+        "name": "Gemini Helium (Medium)",
+        "slug": "gemini-helium-medium",
+        "creator": "Google",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": 40
+    },
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "a862575e-913e-4fa0-b3db-910544ed70bc",
+        "name": "Gemini Helium (Minimal)",
+        "slug": "gemini-helium-minimal",
+        "creator": "Google",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": 21
+    },
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
+        "name": "Gemini Helium (Xhigh)",
+        "slug": "gemini-helium",
+        "creator": "Google",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": 55
+    },
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "86143cec-92ed-42dc-98ab-222062133229",
+        "name": "Inkling Interaction",
+        "slug": "inkling-interaction",
+        "creator": "Thinking Machines",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": null
+    },
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "2b290c78-dce3-433a-b75b-567399a84909",
+        "name": "Kimi K3.1 Pro (High)",
+        "slug": "kimi-k3-1-pro-high",
+        "creator": "Kimi",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": null
+    },
+    {
+      "date": "2026-12-19",
+      "type": "added",
+      "model": {
+        "id": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
+        "name": "Muse Glimmer 1.5 (Xhigh)",
+        "slug": "muse-glimmer-1-5",
+        "creator": "Meta",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-19"
+      },
+      "intelligence": 31
+    },
+    {
+      "date": "2026-12-19",
+      "type": "price",
+      "model": {
+        "id": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
+        "name": "Inkling (High)",
+        "slug": "inkling-high",
+        "creator": "Thinking Machines",
+        "first_seen": "2026-11-18",
+        "last_seen": "2026-12-19"
+      },
+      "metric": "priceIn",
+      "from": 1,
+      "to": null
+    },
+    {
+      "date": "2026-12-19",
+      "type": "price",
+      "model": {
+        "id": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
+        "name": "Inkling (High)",
+        "slug": "inkling-high",
+        "creator": "Thinking Machines",
+        "first_seen": "2026-11-18",
+        "last_seen": "2026-12-19"
+      },
+      "metric": "priceOut",
+      "from": 4.05,
+      "to": null
+    },
+    {
+      "date": "2026-12-19",
+      "type": "price",
+      "model": {
+        "id": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
+        "name": "Inkling (Xhigh)",
+        "slug": "inkling",
+        "creator": "Thinking Machines",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-19"
+      },
+      "metric": "priceIn",
+      "from": 1,
+      "to": 1.2
+    },
+    {
+      "date": "2026-12-19",
+      "type": "price",
+      "model": {
+        "id": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
+        "name": "Inkling (Xhigh)",
+        "slug": "inkling",
+        "creator": "Thinking Machines",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-19"
+      },
+      "metric": "priceOut",
+      "from": 4.05,
+      "to": 5
+    },
     {
       "date": "2026-12-18",
       "type": "added",

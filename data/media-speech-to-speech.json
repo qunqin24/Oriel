@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T00:13:50.067Z",
+  "fetched_at": "2026-12-19T00:07:26.743Z",
   "tier": "free",
   "data": [
     {
@@ -615,6 +615,18 @@
       "tau_voice_score": 0.449
     },
     {
+      "id": "2c9a4335-90d3-4bdc-9d3d-7f06b0e032ee",
+      "name": "GPT-Live-1.2 (Astra, high)",
+      "slug": "openai-gpt-live-aji-alpha",
+      "model_creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI"
+      },
+      "bba_score": 0.974,
+      "fdb_score": 0.938,
+      "tau_voice_score": 0.891
+    },
+    {
       "id": "052724c5-88b7-4445-b6e2-484ddcb0b56b",
       "name": "Gemini Live 1 (High)",
       "slug": "lucid-chatter-high",
@@ -649,6 +661,30 @@
       "bba_score": 0.983,
       "fdb_score": 0.952,
       "tau_voice_score": 0.847
+    },
+    {
+      "id": "16789b49-0247-44b1-bccb-020e914baca1",
+      "name": "Inkling Interaction",
+      "slug": "thinking-machines-inkling-interaction",
+      "model_creator": {
+        "id": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
+        "name": "Thinking Machines"
+      },
+      "bba_score": 0.977,
+      "fdb_score": null,
+      "tau_voice_score": 0.789
+    },
+    {
+      "id": "65e2982a-e340-4adc-903c-e48d631f72f7",
+      "name": "Inkling Interaction (Inkling 2)",
+      "slug": "thinking-machines-inkling-interaction-delegation",
+      "model_creator": {
+        "id": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
+        "name": "Thinking Machines"
+      },
+      "bba_score": 0.991,
+      "fdb_score": null,
+      "tau_voice_score": 0.884
     }
   ]
 }
