@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T23:44:20.577Z",
+  "fetched_at": "2026-12-21T00:13:05.451Z",
   "tier": "free",
   "data": [
     {
@@ -10,8 +10,8 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 1360,
-      "ci_95": 18
+      "elo": 1359,
+      "ci_95": 17
     },
     {
       "id": "1743efcc-71b5-415c-9a64-f03c739127ef",
@@ -21,7 +21,18 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1345,
+      "elo": 1346,
+      "ci_95": 13
+    },
+    {
+      "id": "5731ba67-aafe-4ebd-be07-5b7f86454d01",
+      "name": "Eleven v4",
+      "slug": "eleven-v4",
+      "model_creator": {
+        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
+        "name": "ElevenLabs"
+      },
+      "elo": 1341,
       "ci_95": 13
     },
     {
@@ -32,30 +43,8 @@
         "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
         "name": "Fish Audio"
       },
-      "elo": 1342,
+      "elo": 1340,
       "ci_95": 18
-    },
-    {
-      "id": "5731ba67-aafe-4ebd-be07-5b7f86454d01",
-      "name": "Eleven v4",
-      "slug": "eleven-v4",
-      "model_creator": {
-        "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
-        "name": "ElevenLabs"
-      },
-      "elo": 1342,
-      "ci_95": 13
-    },
-    {
-      "id": "115a5db6-9345-48df-a046-918f3126f8f6",
-      "name": "StepAudio 3 TTS",
-      "slug": "stepaudio-3-tts",
-      "model_creator": {
-        "id": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
-        "name": "StepFun"
-      },
-      "elo": 1310,
-      "ci_95": 14
     },
     {
       "id": "2b4a0975-2444-413e-a68d-8085651556b5",
@@ -65,8 +54,19 @@
         "id": "e29a151f-9037-4b84-88c9-cd551a0cc92f",
         "name": "MOSS AI"
       },
-      "elo": 1309,
+      "elo": 1310,
       "ci_95": 16
+    },
+    {
+      "id": "115a5db6-9345-48df-a046-918f3126f8f6",
+      "name": "StepAudio 3 TTS",
+      "slug": "stepaudio-3-tts",
+      "model_creator": {
+        "id": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
+        "name": "StepFun"
+      },
+      "elo": 1309,
+      "ci_95": 14
     },
     {
       "id": "f65ccaf3-a765-4f09-9813-acbac77de69e",
@@ -76,7 +76,7 @@
         "id": "237d1944-ea14-43ed-82e6-3ab69698c9b4",
         "name": "SpeechifyAI"
       },
-      "elo": 1299,
+      "elo": 1300,
       "ci_95": 14
     },
     {
@@ -120,7 +120,7 @@
         "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
         "name": "Fish Audio"
       },
-      "elo": 1280,
+      "elo": 1279,
       "ci_95": 14
     },
     {
@@ -131,7 +131,7 @@
         "id": "3aab6d2e-04b0-43ee-996f-d8ef76ac3232",
         "name": "Inworld"
       },
-      "elo": 1277,
+      "elo": 1276,
       "ci_95": 12
     },
     {
@@ -164,7 +164,7 @@
         "id": "237d1944-ea14-43ed-82e6-3ab69698c9b4",
         "name": "SpeechifyAI"
       },
-      "elo": 1256,
+      "elo": 1257,
       "ci_95": 10
     },
     {
@@ -197,7 +197,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1220,
+      "elo": 1221,
       "ci_95": 10
     },
     {
@@ -230,7 +230,7 @@
         "id": "3aab6d2e-04b0-43ee-996f-d8ef76ac3232",
         "name": "Inworld"
       },
-      "elo": 1215,
+      "elo": 1216,
       "ci_95": 11
     },
     {
@@ -241,7 +241,7 @@
         "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
         "name": "Mistral"
       },
-      "elo": 1211,
+      "elo": 1212,
       "ci_95": 12
     },
     {
@@ -252,7 +252,7 @@
         "id": "4fb0e648-ff21-4fe3-909b-290fba140579",
         "name": "AssemblyAI"
       },
-      "elo": 1203,
+      "elo": 1202,
       "ci_95": 13
     },
     {
@@ -274,7 +274,7 @@
         "id": "1fa5b287-d75e-4268-a1c1-c04c0a9e512a",
         "name": "Cartesia"
       },
-      "elo": 1197,
+      "elo": 1198,
       "ci_95": 10
     },
     {
@@ -285,7 +285,7 @@
         "id": "2ec53bc5-5f0a-4614-b05b-ddefb9c5d4a5",
         "name": "Soniox"
       },
-      "elo": 1183,
+      "elo": 1182,
       "ci_95": 10
     },
     {
@@ -307,7 +307,7 @@
         "id": "a7dece53-2775-474b-8a96-8be0a1e0ea38",
         "name": "Gradium"
       },
-      "elo": 1179,
+      "elo": 1178,
       "ci_95": 12
     },
     {
@@ -340,7 +340,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1171,
+      "elo": 1172,
       "ci_95": 9
     },
     {
@@ -428,7 +428,7 @@
         "id": "fccade0c-ac6f-4c87-9c6e-59957a1e93b9",
         "name": "async"
       },
-      "elo": 1137,
+      "elo": 1139,
       "ci_95": 11
     },
     {
@@ -516,7 +516,7 @@
         "id": "de9fca17-0f5d-4dbe-9ce3-1cb835a3721d",
         "name": "SILMA AI"
       },
-      "elo": 1115,
+      "elo": 1114,
       "ci_95": 12
     },
     {
@@ -549,7 +549,7 @@
         "id": "237d1944-ea14-43ed-82e6-3ab69698c9b4",
         "name": "SpeechifyAI"
       },
-      "elo": 1109,
+      "elo": 1108,
       "ci_95": 10
     },
     {
@@ -571,7 +571,7 @@
         "id": "b28a9155-95e8-460a-82fe-8271e5f2bc77",
         "name": "Fish Audio"
       },
-      "elo": 1100,
+      "elo": 1101,
       "ci_95": 11
     },
     {
@@ -582,7 +582,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1099,
+      "elo": 1100,
       "ci_95": 10
     },
     {
@@ -663,23 +663,23 @@
       "ci_95": 11
     },
     {
-      "id": "6d2c7daa-7585-4b85-b1db-239c1c29b9a3",
-      "name": "Speech 2.6",
-      "slug": "speech-2-6",
-      "model_creator": {
-        "id": "c00228db-bdc5-4af4-85ac-44d760b35279",
-        "name": "Hithink"
-      },
-      "elo": 1086,
-      "ci_95": 11
-    },
-    {
       "id": "953aeced-7f15-4a02-a2f5-3c9cfccbbb39",
       "name": "Speech-02-Turbo",
       "slug": "speech-02-turbo",
       "model_creator": {
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
+      },
+      "elo": 1086,
+      "ci_95": 11
+    },
+    {
+      "id": "6d2c7daa-7585-4b85-b1db-239c1c29b9a3",
+      "name": "Speech 2.6",
+      "slug": "speech-2-6",
+      "model_creator": {
+        "id": "c00228db-bdc5-4af4-85ac-44d760b35279",
+        "name": "Hithink"
       },
       "elo": 1086,
       "ci_95": 11
@@ -791,7 +791,7 @@
         "id": "0c303112-430d-4367-a484-51defaa2e166",
         "name": "NVIDIA"
       },
-      "elo": 1061,
+      "elo": 1060,
       "ci_95": 11
     },
     {
@@ -835,7 +835,7 @@
         "id": "5147c8b4-61d5-4070-9324-8adf8aa144c2",
         "name": "Xiaomi"
       },
-      "elo": 1051,
+      "elo": 1050,
       "ci_95": 11
     },
     {
@@ -891,7 +891,7 @@
         "name": "Fish Audio"
       },
       "elo": 1043,
-      "ci_95": 20
+      "ci_95": 21
     },
     {
       "id": "765fd2b5-acb4-490f-a402-eaad710f23e1",
@@ -967,19 +967,8 @@
         "id": "8342a503-53a9-4cb5-bc5b-daaa9e13dc23",
         "name": "Boson AI"
       },
-      "elo": 1030,
+      "elo": 1032,
       "ci_95": 12
-    },
-    {
-      "id": "58e4baac-f1c7-4a67-b812-bb7feda26a3b",
-      "name": "Bland Speech v3",
-      "slug": "bland-0830",
-      "model_creator": {
-        "id": "3ab10c2e-eaa1-472e-b59c-d79818a52469",
-        "name": "Bland AI"
-      },
-      "elo": 1029,
-      "ci_95": 11
     },
     {
       "id": "c8c8fcf1-03cb-4b63-a6c9-d72cab227b3f",
@@ -988,6 +977,17 @@
       "model_creator": {
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
+      },
+      "elo": 1029,
+      "ci_95": 11
+    },
+    {
+      "id": "58e4baac-f1c7-4a67-b812-bb7feda26a3b",
+      "name": "Bland Speech v3",
+      "slug": "bland-0830",
+      "model_creator": {
+        "id": "3ab10c2e-eaa1-472e-b59c-d79818a52469",
+        "name": "Bland AI"
       },
       "elo": 1029,
       "ci_95": 11
@@ -1099,7 +1099,7 @@
         "id": "b3c6f289-a15c-4591-a8c4-ea0d42a976a7",
         "name": "KugelAudio"
       },
-      "elo": 932,
+      "elo": 931,
       "ci_95": 12
     },
     {
