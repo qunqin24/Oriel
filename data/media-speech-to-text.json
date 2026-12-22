@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T00:13:05.451Z",
+  "fetched_at": "2026-12-22T02:33:50.428Z",
   "tier": "free",
   "data": [
     {
@@ -201,15 +201,6 @@
       "aa_wer_index": 0.0376
     },
     {
-      "id": "5a86207e-e78f-48ba-bad4-894caded7b99",
-      "name": "Voxtral Small, Mistral",
-      "model_creator": {
-        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
-        "name": "Mistral"
-      },
-      "aa_wer_index": 0.0269
-    },
-    {
       "id": "9480308b-edde-403f-b67d-f0125f974f4e",
       "name": "Qwen3.5 Omni Plus",
       "model_creator": {
@@ -235,6 +226,15 @@
         "name": "Google"
       },
       "aa_wer_index": 0.0347
+    },
+    {
+      "id": "5a86207e-e78f-48ba-bad4-894caded7b99",
+      "name": "Mistral Voxtral Small",
+      "model_creator": {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "name": "Mistral"
+      },
+      "aa_wer_index": 0.0269
     },
     {
       "id": "d19f07f9-8a59-4e7b-80db-22f02830965c",
@@ -343,15 +343,6 @@
         "name": "Microsoft AI"
       },
       "aa_wer_index": 0.0229
-    },
-    {
-      "id": "3c776695-24a0-4c90-bf72-b43089a99966",
-      "name": "Voxtral Small Transcribe 3",
-      "model_creator": {
-        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
-        "name": "Mistral"
-      },
-      "aa_wer_index": 0.0193
     },
     {
       "id": "484244d8-0d89-48c2-8f6d-9be27093bf9a",
@@ -496,15 +487,6 @@
         "name": "OpenAI"
       },
       "aa_wer_index": 0.0393
-    },
-    {
-      "id": "0797c904-621a-41a4-be01-673893d0289e",
-      "name": "Voxtral Mini Transcribe 3",
-      "model_creator": {
-        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
-        "name": "Mistral"
-      },
-      "aa_wer_index": 0.02
     },
     {
       "id": "fcbcc38c-3aa2-4f95-8cbc-7d6d8547ac2a",
@@ -739,6 +721,24 @@
         "name": "OpenAI"
       },
       "aa_wer_index": 0.0403
+    },
+    {
+      "id": "fe40ae1c-a286-4c56-89db-07fb025ad753",
+      "name": "Mistral Voxtral Mini Transcribe 3.1",
+      "model_creator": {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "name": "Mistral"
+      },
+      "aa_wer_index": 0.0198
+    },
+    {
+      "id": "8b0fa9ed-0dc3-4237-9d39-532adc6d8ae5",
+      "name": "Mistral Voxtral Small Transcribe 3.1",
+      "model_creator": {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "name": "Mistral"
+      },
+      "aa_wer_index": 0.0196
     }
   ]
 }

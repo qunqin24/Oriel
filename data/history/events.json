@@ -1,6 +1,248 @@
 {
-  "generated_at": "2026-12-21T00:13:06.765Z",
+  "generated_at": "2026-12-22T02:33:52.107Z",
   "events": [
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+        "name": "Claude Opus 5.6 (High, Default Fallback)",
+        "slug": "claude-opus-5-6-high",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 61
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "a4420f12-6102-455f-a699-d3fd4487be86",
+        "name": "Claude Opus 5.6 (Low, Default Fallback)",
+        "slug": "claude-opus-5-6-low",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 59
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+        "name": "Claude Opus 5.6 (Max, Default Fallback)",
+        "slug": "claude-opus-5-6",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 65
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+        "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+        "slug": "claude-opus-5-6-medium",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 59
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+        "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+        "slug": "claude-opus-5-6-xhigh",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 62
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+        "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+        "slug": "claude-sonnet-5-6-high",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 54
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+        "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+        "slug": "claude-sonnet-5-6-low",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 46
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+        "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+        "slug": "claude-sonnet-5-6",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 59
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+        "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+        "slug": "claude-sonnet-5-6-medium",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 49
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+        "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+        "slug": "claude-sonnet-5-6-xhigh",
+        "creator": "Anthropic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 57
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "57897275-148e-49b5-8004-e2559f729d7f",
+        "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+        "slug": "gpt-6-3-astra-default-system-prompt",
+        "creator": "OpenAI",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": null
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "0149249d-beff-42ff-86b7-0282a10d3560",
+        "name": "Muse Ember 1.1 (High)",
+        "slug": "muse-ember-1-1-high",
+        "creator": "Meta",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 34
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+        "name": "Muse Ember 1.1 (Xhigh)",
+        "slug": "muse-ember-1-1-xhigh",
+        "creator": "Meta",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 35
+    },
+    {
+      "date": "2026-12-22",
+      "type": "added",
+      "model": {
+        "id": "73d020ae-d00f-4285-b185-d163d464b33c",
+        "name": "SubQ Savant 1.5",
+        "slug": "subq-savant-1-5",
+        "creator": "Subquadratic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-22"
+      },
+      "intelligence": 37
+    },
+    {
+      "date": "2026-12-22",
+      "type": "price",
+      "model": {
+        "id": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "name": "Beam 1.0",
+        "slug": "reflection-beam",
+        "creator": "Reflection",
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-12-22"
+      },
+      "metric": "priceIn",
+      "from": 0.4,
+      "to": 0.35
+    },
+    {
+      "date": "2026-12-22",
+      "type": "price",
+      "model": {
+        "id": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "name": "Beam 1.0",
+        "slug": "reflection-beam",
+        "creator": "Reflection",
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-12-22"
+      },
+      "metric": "priceOut",
+      "from": 1.2,
+      "to": 1.1
+    },
+    {
+      "date": "2026-12-22",
+      "type": "price",
+      "model": {
+        "id": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
+        "name": "Muse Glimmer (High)",
+        "slug": "muse-glimmer",
+        "creator": "Meta",
+        "first_seen": "2026-08-12",
+        "last_seen": "2026-12-22"
+      },
+      "metric": "priceIn",
+      "from": 0.3,
+      "to": 0.32
+    },
+    {
+      "date": "2026-12-22",
+      "type": "price",
+      "model": {
+        "id": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
+        "name": "Muse Glimmer (High)",
+        "slug": "muse-glimmer",
+        "creator": "Meta",
+        "first_seen": "2026-08-12",
+        "last_seen": "2026-12-22"
+      },
+      "metric": "priceOut",
+      "from": 1.2,
+      "to": 1.35
+    },
     {
       "date": "2026-12-19",
       "type": "added",

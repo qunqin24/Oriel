@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T00:13:05.451Z",
+  "fetched_at": "2026-12-22T02:33:50.428Z",
   "tier": "free",
   "data": [
     {
@@ -10,8 +10,8 @@
         "id": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
         "name": "Meta"
       },
-      "elo": 1248,
-      "ci_95": 15
+      "elo": 1249,
+      "ci_95": 14
     },
     {
       "id": "c624ed63-f983-452a-8cff-cda3d566687b",
@@ -33,7 +33,7 @@
         "name": "Alibaba"
       },
       "elo": 1196,
-      "ci_95": 17
+      "ci_95": 16
     },
     {
       "id": "48635dd3-c2f3-400e-b739-49a29c61c0ad",
@@ -47,17 +47,6 @@
       "ci_95": 14
     },
     {
-      "id": "3fcc695a-8e84-463e-8bae-5344f6806853",
-      "name": "MAGI-2",
-      "slug": "magi-2",
-      "model_creator": {
-        "id": "319e519d-a916-49f0-8708-ce0b54073a3c",
-        "name": "Sand.ai"
-      },
-      "elo": 1143,
-      "ci_95": 13
-    },
-    {
       "id": "af7808f7-e0bf-4832-9e2e-65c036899b95",
       "name": "HeyGen Video 1",
       "slug": "heygen-video-1",
@@ -65,7 +54,18 @@
         "id": "42a993bf-a299-4dfa-add5-a90343098244",
         "name": "HeyGen"
       },
-      "elo": 1142,
+      "elo": 1143,
+      "ci_95": 12
+    },
+    {
+      "id": "3fcc695a-8e84-463e-8bae-5344f6806853",
+      "name": "MAGI-2",
+      "slug": "magi-2",
+      "model_creator": {
+        "id": "319e519d-a916-49f0-8708-ce0b54073a3c",
+        "name": "Sand.ai"
+      },
+      "elo": 1141,
       "ci_95": 13
     },
     {
@@ -76,7 +76,7 @@
         "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
         "name": "Alibaba"
       },
-      "elo": 1140,
+      "elo": 1139,
       "ci_95": 13
     },
     {
@@ -109,7 +109,7 @@
         "id": "d3f67dc4-ba4d-4103-ba79-ee321ca99b40",
         "name": "Fal"
       },
-      "elo": 1136,
+      "elo": 1135,
       "ci_95": 14
     },
     {
@@ -120,7 +120,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1128,
+      "elo": 1127,
       "ci_95": 13
     },
     {
@@ -131,7 +131,7 @@
         "id": "62cc833b-f55a-4489-bcae-54806d4b04ff",
         "name": "KlingAI"
       },
-      "elo": 1117,
+      "elo": 1116,
       "ci_95": 14
     },
     {
@@ -142,7 +142,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1111,
+      "elo": 1110,
       "ci_95": 14
     },
     {
@@ -153,7 +153,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 1107,
+      "elo": 1108,
       "ci_95": 13
     },
     {
@@ -164,7 +164,7 @@
         "id": "a98e0396-4ef1-4a39-bb12-b004c7590bee",
         "name": "Pruna AI"
       },
-      "elo": 1106,
+      "elo": 1104,
       "ci_95": 14
     },
     {
@@ -197,7 +197,7 @@
         "id": "acea75bb-3f76-4ce0-b168-741a31fcec0a",
         "name": "Pika Art"
       },
-      "elo": 1095,
+      "elo": 1094,
       "ci_95": 13
     },
     {
@@ -230,7 +230,7 @@
         "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
         "name": "ByteDance Seed"
       },
-      "elo": 1080,
+      "elo": 1079,
       "ci_95": 15
     },
     {
@@ -311,17 +311,6 @@
       "ci_95": 13
     },
     {
-      "id": "d9945614-fbf2-479a-bcc3-ce067030fcbd",
-      "name": "MAGI-2 Preview",
-      "slug": "magi-2-preview-latest",
-      "model_creator": {
-        "id": "319e519d-a916-49f0-8708-ce0b54073a3c",
-        "name": "Sand.ai"
-      },
-      "elo": 1009,
-      "ci_95": 13
-    },
-    {
       "id": "d149ad95-b3b2-4d23-8611-07a84c1a0e7f",
       "name": "Kling 3.0 1080p (Pro)",
       "slug": "kling-3-0-pro",
@@ -340,7 +329,7 @@
         "id": "62cc833b-f55a-4489-bcae-54806d4b04ff",
         "name": "KlingAI"
       },
-      "elo": 988,
+      "elo": 989,
       "ci_95": 13
     },
     {
@@ -352,7 +341,7 @@
         "name": "PixVerse"
       },
       "elo": 984,
-      "ci_95": 15
+      "ci_95": 14
     },
     {
       "id": "c478c4a7-cd9f-41ac-8995-355556eb8707",
@@ -384,7 +373,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 952,
+      "elo": 951,
       "ci_95": 13
     },
     {
@@ -395,7 +384,18 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 941,
+      "elo": 939,
+      "ci_95": 14
+    },
+    {
+      "id": "791ff10c-594f-418b-9c1a-39313784d759",
+      "name": "LTX-2.5 Pro",
+      "slug": "ltx-2-5-pro",
+      "model_creator": {
+        "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
+        "name": "Lightricks"
+      },
+      "elo": 925,
       "ci_95": 14
     },
     {
@@ -407,17 +407,6 @@
         "name": "Lightricks"
       },
       "elo": 924,
-      "ci_95": 14
-    },
-    {
-      "id": "791ff10c-594f-418b-9c1a-39313784d759",
-      "name": "LTX-2.5 Pro",
-      "slug": "ltx-2-5-pro",
-      "model_creator": {
-        "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
-        "name": "Lightricks"
-      },
-      "elo": 923,
       "ci_95": 14
     },
     {
@@ -450,7 +439,7 @@
         "id": "e3a5ba75-0127-45b0-8bcc-2864b8dd404d",
         "name": "Vidu"
       },
-      "elo": 893,
+      "elo": 892,
       "ci_95": 14
     },
     {
@@ -472,7 +461,7 @@
         "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
         "name": "Lightricks"
       },
-      "elo": 846,
+      "elo": 845,
       "ci_95": 14
     },
     {
@@ -483,7 +472,7 @@
         "id": "ed94442e-da40-4fa6-a209-c7e9e095a75f",
         "name": "Lightricks"
       },
-      "elo": 832,
+      "elo": 831,
       "ci_95": 15
     },
     {
@@ -494,7 +483,7 @@
         "id": "033e3219-6b49-43b4-a86f-b92a63e3ebb2",
         "name": "Creatify"
       },
-      "elo": 830,
+      "elo": 829,
       "ci_95": 15
     },
     {
@@ -505,7 +494,7 @@
         "id": "acea75bb-3f76-4ce0-b168-741a31fcec0a",
         "name": "Pika Art"
       },
-      "elo": 829,
+      "elo": 828,
       "ci_95": 15
     },
     {
@@ -516,7 +505,7 @@
         "id": "a98e0396-4ef1-4a39-bb12-b004c7590bee",
         "name": "Pruna AI"
       },
-      "elo": 799,
+      "elo": 798,
       "ci_95": 15
     }
   ]

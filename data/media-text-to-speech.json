@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T00:13:05.451Z",
+  "fetched_at": "2026-12-22T02:33:50.428Z",
   "tier": "free",
   "data": [
     {
@@ -23,6 +23,17 @@
       },
       "elo": 1346,
       "ci_95": 13
+    },
+    {
+      "id": "d5b70ea1-06c1-4bcf-a77a-dc47f0e81e91",
+      "name": "Mistral Voxtral 3.1 TTS",
+      "slug": "voxtral-mini-tts-3-1",
+      "model_creator": {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "name": "Mistral"
+      },
+      "elo": 1344,
+      "ci_95": 17
     },
     {
       "id": "5731ba67-aafe-4ebd-be07-5b7f86454d01",
@@ -235,7 +246,7 @@
     },
     {
       "id": "ec6b1b97-62a5-4bf3-b838-17ab97d632c6",
-      "name": "Voxtral 3 TTS",
+      "name": "Mistral Voxtral 3 TTS",
       "slug": "voxtral-3-tts",
       "model_creator": {
         "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
