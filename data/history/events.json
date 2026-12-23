@@ -1,6 +1,124 @@
 {
-  "generated_at": "2026-12-22T02:33:52.107Z",
+  "generated_at": "2026-12-23T01:04:10.348Z",
   "events": [
+    {
+      "date": "2026-12-23",
+      "type": "added",
+      "model": {
+        "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+        "name": "Kimi K3.2 Flash (Max)",
+        "slug": "kimi-k3-2-flash",
+        "creator": "Kimi",
+        "first_seen": "2026-12-23",
+        "last_seen": "2026-12-23"
+      },
+      "intelligence": 43
+    },
+    {
+      "date": "2026-12-23",
+      "type": "price",
+      "model": {
+        "id": "fb65266f-5a7d-403c-85d5-ccdf0d1ca838",
+        "name": "DeepSeek V3.1 (Non-reasoning)",
+        "slug": "deepseek-v3-1",
+        "creator": "DeepSeek",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-23"
+      },
+      "metric": "priceIn",
+      "from": 0.53,
+      "to": 0.56
+    },
+    {
+      "date": "2026-12-23",
+      "type": "price",
+      "model": {
+        "id": "fb65266f-5a7d-403c-85d5-ccdf0d1ca838",
+        "name": "DeepSeek V3.1 (Non-reasoning)",
+        "slug": "deepseek-v3-1",
+        "creator": "DeepSeek",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-23"
+      },
+      "metric": "priceOut",
+      "from": 1.59,
+      "to": 1.68
+    },
+    {
+      "date": "2026-12-23",
+      "type": "price",
+      "model": {
+        "id": "d0aa27aa-4705-4184-9a1d-483b78c9331c",
+        "name": "Gemma 4 31B (Non-reasoning)",
+        "slug": "gemma-4-31b-non-reasoning",
+        "creator": "Google",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-23"
+      },
+      "metric": "priceIn",
+      "from": 0.15,
+      "to": 0.17
+    },
+    {
+      "date": "2026-12-23",
+      "type": "price",
+      "model": {
+        "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+        "name": "Ling 3.2 Flash",
+        "slug": "ling-3-2-flash",
+        "creator": "InclusionAI",
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-23"
+      },
+      "metric": "priceIn",
+      "from": 0.075,
+      "to": 0.3
+    },
+    {
+      "date": "2026-12-23",
+      "type": "price",
+      "model": {
+        "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+        "name": "Ling 3.2 Flash",
+        "slug": "ling-3-2-flash",
+        "creator": "InclusionAI",
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-23"
+      },
+      "metric": "priceOut",
+      "from": 0.22,
+      "to": 0.9
+    },
+    {
+      "date": "2026-12-23",
+      "type": "price",
+      "model": {
+        "id": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
+        "name": "Muse Glimmer 1.5 (Xhigh)",
+        "slug": "muse-glimmer-1-5",
+        "creator": "Meta",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-23"
+      },
+      "metric": "priceIn",
+      "from": null,
+      "to": 0.3
+    },
+    {
+      "date": "2026-12-23",
+      "type": "price",
+      "model": {
+        "id": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
+        "name": "Muse Glimmer 1.5 (Xhigh)",
+        "slug": "muse-glimmer-1-5",
+        "creator": "Meta",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-23"
+      },
+      "metric": "priceOut",
+      "from": null,
+      "to": 1.2
+    },
     {
       "date": "2026-12-22",
       "type": "added",
