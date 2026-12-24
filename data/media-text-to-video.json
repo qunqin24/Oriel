@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T01:04:04.589Z",
+  "fetched_at": "2026-12-24T01:11:04.642Z",
   "tier": "free",
   "data": [
     {
@@ -12,6 +12,17 @@
       },
       "elo": 1250,
       "ci_95": 14
+    },
+    {
+      "id": "24560c8e-f93a-4e8b-b58c-fe9f3590294d",
+      "name": "Kling 4.5 Preview",
+      "slug": "kling-4-5-preview",
+      "model_creator": {
+        "id": "62cc833b-f55a-4489-bcae-54806d4b04ff",
+        "name": "KlingAI"
+      },
+      "elo": 1239,
+      "ci_95": 15
     },
     {
       "id": "c624ed63-f983-452a-8cff-cda3d566687b",

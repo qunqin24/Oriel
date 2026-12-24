@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T01:04:04.589Z",
+  "fetched_at": "2026-12-24T01:11:04.642Z",
   "tier": "free",
   "data": [
     {
@@ -637,6 +637,18 @@
       "bba_score": 0.969,
       "fdb_score": 0.962,
       "tau_voice_score": 0.869
+    },
+    {
+      "id": "d45ef44e-2e77-42b1-99ad-81de9107a3c2",
+      "name": "Qwen Audio 3.1 Realtime Flash",
+      "slug": "qwen-audio-3-1-realtime-flash",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "bba_score": 0.986,
+      "fdb_score": null,
+      "tau_voice_score": 0.76
     },
     {
       "id": "15a8aa98-0e2b-4706-8323-7fa4573afc26",
