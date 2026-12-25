@@ -1,6 +1,214 @@
 {
-  "generated_at": "2026-12-24T01:11:05.584Z",
+  "generated_at": "2026-12-25T01:06:23.083Z",
   "events": [
+    {
+      "date": "2026-12-25",
+      "type": "added",
+      "model": {
+        "id": "7bae97a8-99a8-4927-ba6c-5a81c4e8fc39",
+        "name": "dfs-flash1",
+        "slug": "dfs-flash1",
+        "creator": "depthfirst",
+        "first_seen": "2026-12-25",
+        "last_seen": "2026-12-25"
+      },
+      "intelligence": null
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+        "name": "DeepSeek V4.1 Flash 1214 (High)",
+        "slug": "deepseek-v4-1-flash-1214-high",
+        "creator": "DeepSeek",
+        "first_seen": "2026-12-19",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 36,
+      "to": 37
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+        "name": "DeepSeek V4.1 Flash 1214 (Max)",
+        "slug": "deepseek-v4-1-flash",
+        "creator": "DeepSeek",
+        "first_seen": "2026-12-16",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 38,
+      "to": 40
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
+        "name": "Gemini 4 Hydrogen (Xhigh)",
+        "slug": "gemini-4-hydrogen",
+        "creator": "Google",
+        "first_seen": "2026-11-13",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 50,
+      "to": 51
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+        "name": "GPT-6.3 Astra (Persistent)",
+        "slug": "gpt-6-3-astra-persistent",
+        "creator": "OpenAI",
+        "first_seen": "2026-12-12",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": null,
+      "to": 61
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "272f5f03-aea9-4675-a244-2b753b618cdf",
+        "name": "Grok 4.7 (High)",
+        "slug": "grok-4-7-high",
+        "creator": "SpaceXAI",
+        "first_seen": "2026-09-22",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 33,
+      "to": 34
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+        "name": "Kimi K3.2 Flash (Max)",
+        "slug": "kimi-k3-2-flash",
+        "creator": "Kimi",
+        "first_seen": "2026-12-23",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 43,
+      "to": 44
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+        "name": "Ling 3.2 Flash",
+        "slug": "ling-3-2-flash",
+        "creator": "InclusionAI",
+        "first_seen": "2026-12-07",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 29,
+      "to": 30
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
+        "name": "MiniMax-M4 (Low)",
+        "slug": "minimax-m4-low",
+        "creator": "MiniMax",
+        "first_seen": "2026-12-10",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 37,
+      "to": 38
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "50945556-858a-4154-83e5-8a9d0a211eae",
+        "name": "Mistral 5 Nano (Max)",
+        "slug": "mistral-5-0-nano",
+        "creator": "Mistral",
+        "first_seen": "2026-12-18",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 33,
+      "to": 34
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+        "name": "Muse Ember 1.1 (Xhigh)",
+        "slug": "muse-ember-1-1-xhigh",
+        "creator": "Meta",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 35,
+      "to": 36
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "38a98e3d-779b-49ec-b005-230a3a72088a",
+        "name": "Muse Wonder (High)",
+        "slug": "muse-wonder-high",
+        "creator": "Meta",
+        "first_seen": "2026-11-06",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 36,
+      "to": 37
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+        "name": "Step 5",
+        "slug": "step-5",
+        "creator": "StepFun",
+        "first_seen": "2026-12-01",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 36,
+      "to": 37
+    },
+    {
+      "date": "2026-12-25",
+      "type": "score",
+      "model": {
+        "id": "73d020ae-d00f-4285-b185-d163d464b33c",
+        "name": "SubQ Savant 1.5",
+        "slug": "subq-savant-1-5",
+        "creator": "Subquadratic",
+        "first_seen": "2026-12-22",
+        "last_seen": "2026-12-25"
+      },
+      "metric": "intelligence",
+      "from": 37,
+      "to": 38
+    },
     {
       "date": "2026-12-24",
       "type": "removed",

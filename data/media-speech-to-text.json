@@ -1,16 +1,7 @@
 {
-  "fetched_at": "2026-12-24T01:11:04.642Z",
+  "fetched_at": "2026-12-25T01:06:21.511Z",
   "tier": "free",
   "data": [
-    {
-      "id": "8f16f54e-400b-42c1-9f76-6492377f41c7",
-      "name": "Speechmatics Enhanced",
-      "model_creator": {
-        "id": "33abe1aa-c54f-445e-adf6-0f7a470ef068",
-        "name": "Speechmatics"
-      },
-      "aa_wer_index": 0.0398
-    },
     {
       "id": "26403f98-fe1f-43ab-b1cd-0200269f0d96",
       "name": "Raon Speech",
@@ -154,6 +145,15 @@
         "name": "Inworld"
       },
       "aa_wer_index": 0.0386
+    },
+    {
+      "id": "8f16f54e-400b-42c1-9f76-6492377f41c7",
+      "name": "Speechmatics Enhanced",
+      "model_creator": {
+        "id": "33abe1aa-c54f-445e-adf6-0f7a470ef068",
+        "name": "Speechmatics"
+      },
+      "aa_wer_index": 0.0398
     },
     {
       "id": "1becd7bb-dc7a-4f2d-8415-e8c02ffdebac",
@@ -417,15 +417,6 @@
       "aa_wer_index": 0.0416
     },
     {
-      "id": "dc693d5d-3d87-40fa-935c-5dc99e741932",
-      "name": "Solaria-3, Gladia",
-      "model_creator": {
-        "id": "549aa512-cfd7-461c-ac15-5a0545ba4d60",
-        "name": "Gladia"
-      },
-      "aa_wer_index": 0.0315
-    },
-    {
       "id": "bd9b97ab-6643-4d85-b7eb-04cba9f07b60",
       "name": "Amazon Transcribe",
       "model_creator": {
@@ -460,6 +451,15 @@
         "name": "Alibaba"
       },
       "aa_wer_index": 0.0394
+    },
+    {
+      "id": "dc693d5d-3d87-40fa-935c-5dc99e741932",
+      "name": "Solaria-3, Gladia",
+      "model_creator": {
+        "id": "549aa512-cfd7-461c-ac15-5a0545ba4d60",
+        "name": "Gladia"
+      },
+      "aa_wer_index": 0.0315
     },
     {
       "id": "4b9dafcd-ea65-4c83-a712-307307b3e410",
@@ -739,6 +739,15 @@
         "name": "Mistral"
       },
       "aa_wer_index": 0.0196
+    },
+    {
+      "id": "85f93803-e829-4f04-b453-e20fd604d9ed",
+      "name": "Seed ASR 2.5",
+      "model_creator": {
+        "id": "2354746c-4775-4a06-b64d-0ba4137785b8",
+        "name": "ByteDance Seed"
+      },
+      "aa_wer_index": 0.0159
     }
   ]
 }
