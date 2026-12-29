@@ -1,6 +1,249 @@
 {
-  "generated_at": "2026-12-28T00:38:30.163Z",
+  "generated_at": "2026-12-29T03:29:00.292Z",
   "events": [
+    {
+      "date": "2026-12-29",
+      "type": "added",
+      "model": {
+        "id": "331ed8b8-a684-44db-a1a3-019686db1dda",
+        "name": "DeepSeek V4.1 Flash 1214 (Low)",
+        "slug": "deepseek-v4-1-flash-low",
+        "creator": "DeepSeek",
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29"
+      },
+      "intelligence": 35
+    },
+    {
+      "date": "2026-12-29",
+      "type": "added",
+      "model": {
+        "id": "24b0b301-21de-4a84-804a-00634d169703",
+        "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+        "slug": "deepseek-v4-1-flash-non-reasoning",
+        "creator": "DeepSeek",
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29"
+      },
+      "intelligence": 25
+    },
+    {
+      "date": "2026-12-29",
+      "type": "added",
+      "model": {
+        "id": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
+        "name": "Kimi K3.2 Flash (High)",
+        "slug": "kimi-k3-2-flash-high",
+        "creator": "Kimi",
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29"
+      },
+      "intelligence": 39
+    },
+    {
+      "date": "2026-12-29",
+      "type": "added",
+      "model": {
+        "id": "02b01c84-c06e-4906-b3c7-648445538cad",
+        "name": "Kimi K3.2 Flash (Low)",
+        "slug": "kimi-k3-2-flash-low",
+        "creator": "Kimi",
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29"
+      },
+      "intelligence": 28
+    },
+    {
+      "date": "2026-12-29",
+      "type": "added",
+      "model": {
+        "id": "7a3ce728-c809-4c53-a207-720d0a24c114",
+        "name": "Kimi K3.2 Flash (Medium)",
+        "slug": "kimi-k3-2-flash-medium",
+        "creator": "Kimi",
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29"
+      },
+      "intelligence": 33
+    },
+    {
+      "date": "2026-12-29",
+      "type": "added",
+      "model": {
+        "id": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
+        "name": "Kimi K3.2 Flash (Xhigh)",
+        "slug": "kimi-k3-2-flash-xhigh",
+        "creator": "Kimi",
+        "first_seen": "2026-12-29",
+        "last_seen": "2026-12-29"
+      },
+      "intelligence": 41
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "69468cce-7b5c-414a-b498-41df4c34df85",
+        "name": "Beam 1.0",
+        "slug": "reflection-beam",
+        "creator": "Reflection",
+        "first_seen": "2026-10-17",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceIn",
+      "from": 0.35,
+      "to": 0.33
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "d3968fd3-97d8-4693-8d26-19cefc6f5d5f",
+        "name": "Hermes 4 - Llama-3.1 405B (Non-reasoning)",
+        "slug": "hermes-4-llama-3-1-405b",
+        "creator": "Nous Research",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceIn",
+      "from": 1,
+      "to": null
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "d3968fd3-97d8-4693-8d26-19cefc6f5d5f",
+        "name": "Hermes 4 - Llama-3.1 405B (Non-reasoning)",
+        "slug": "hermes-4-llama-3-1-405b",
+        "creator": "Nous Research",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceOut",
+      "from": 3,
+      "to": null
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "82b207dd-d285-4a52-b2fc-2cbd27543899",
+        "name": "Hermes 4 - Llama-3.1 405B (Reasoning)",
+        "slug": "hermes-4-llama-3-1-405b-reasoning",
+        "creator": "Nous Research",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceIn",
+      "from": 1,
+      "to": null
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "82b207dd-d285-4a52-b2fc-2cbd27543899",
+        "name": "Hermes 4 - Llama-3.1 405B (Reasoning)",
+        "slug": "hermes-4-llama-3-1-405b-reasoning",
+        "creator": "Nous Research",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceOut",
+      "from": 3,
+      "to": null
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "63872e9c-3377-4a6b-b477-7bba244c38e9",
+        "name": "Nemotron 3 Super 120B A12B (Reasoning)",
+        "slug": "nvidia-nemotron-3-super-120b-a12b",
+        "creator": "NVIDIA",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceIn",
+      "from": 0.3,
+      "to": 0.19
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "63872e9c-3377-4a6b-b477-7bba244c38e9",
+        "name": "Nemotron 3 Super 120B A12B (Reasoning)",
+        "slug": "nvidia-nemotron-3-super-120b-a12b",
+        "creator": "NVIDIA",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceOut",
+      "from": 0.9,
+      "to": 1.4
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "5b52def2-ac9b-4465-ad80-91ea8079e253",
+        "name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
+        "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+        "creator": "NVIDIA",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceIn",
+      "from": 0.6,
+      "to": 0.55
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "5b52def2-ac9b-4465-ad80-91ea8079e253",
+        "name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
+        "slug": "nvidia-nemotron-3-ultra-550b-a55b",
+        "creator": "NVIDIA",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceOut",
+      "from": 2.4,
+      "to": 2.3
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "76dcf6ef-39ea-4be0-b693-b88da25b4caf",
+        "name": "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)",
+        "slug": "nvidia-nemotron-3-nano-30b-a3b-reasoning",
+        "creator": "NVIDIA",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceIn",
+      "from": 0.055,
+      "to": 0.05
+    },
+    {
+      "date": "2026-12-29",
+      "type": "price",
+      "model": {
+        "id": "76dcf6ef-39ea-4be0-b693-b88da25b4caf",
+        "name": "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)",
+        "slug": "nvidia-nemotron-3-nano-30b-a3b-reasoning",
+        "creator": "NVIDIA",
+        "first_seen": "2026-07-23",
+        "last_seen": "2026-12-29"
+      },
+      "metric": "priceOut",
+      "from": 0.22,
+      "to": 0.2
+    },
     {
       "date": "2026-12-26",
       "type": "added",

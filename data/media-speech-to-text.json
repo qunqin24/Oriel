@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T00:38:29.161Z",
+  "fetched_at": "2026-12-29T03:28:58.781Z",
   "tier": "free",
   "data": [
     {
@@ -748,6 +748,24 @@
         "name": "ByteDance Seed"
       },
       "aa_wer_index": 0.0159
+    },
+    {
+      "id": "941d4511-345a-400a-bef3-03222f27a6f8",
+      "name": "Cohere Transcribe 2",
+      "model_creator": {
+        "id": "671d3708-c407-4b8f-b350-f728e4689d26",
+        "name": "Cohere"
+      },
+      "aa_wer_index": 0.0229
+    },
+    {
+      "id": "f5f4970e-a2e8-442d-a28d-7999dfdfdfc7",
+      "name": "Cohere Transcribe 2 Nano",
+      "model_creator": {
+        "id": "671d3708-c407-4b8f-b350-f728e4689d26",
+        "name": "Cohere"
+      },
+      "aa_wer_index": 0.028
     }
   ]
 }

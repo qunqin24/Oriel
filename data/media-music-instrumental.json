@@ -1,7 +1,17 @@
 {
-  "fetched_at": "2026-12-28T00:38:29.161Z",
+  "fetched_at": "2026-12-29T03:28:58.781Z",
   "tier": "free",
   "data": [
+    {
+      "id": "2a84b471-03d3-4f84-bb28-00520d857da1",
+      "name": "Suno v6.1",
+      "model_creator": {
+        "id": "30bf1911-2cd9-4bce-a179-009b174196fc",
+        "name": "Suno"
+      },
+      "elo": 1148,
+      "ci_95": 22
+    },
     {
       "id": "2dd04f45-0137-49c1-b72a-93dd883f0f9c",
       "name": "Suno v6",
@@ -9,8 +19,8 @@
         "id": "30bf1911-2cd9-4bce-a179-009b174196fc",
         "name": "Suno"
       },
-      "elo": 1145,
-      "ci_95": 19
+      "elo": 1147,
+      "ci_95": 18
     },
     {
       "id": "30759e27-613b-46fe-a73d-2a6507cdfb81",
@@ -19,8 +29,8 @@
         "id": "129097a7-4b31-4f07-9482-91fb1814f1d0",
         "name": "Mureka"
       },
-      "elo": 1144,
-      "ci_95": 21
+      "elo": 1141,
+      "ci_95": 20
     },
     {
       "id": "ae3d2d82-b1bd-4a0d-aea0-bd6fa35edf9c",
@@ -29,8 +39,18 @@
         "id": "30bf1911-2cd9-4bce-a179-009b174196fc",
         "name": "Suno"
       },
-      "elo": 1110,
+      "elo": 1108,
       "ci_95": 18
+    },
+    {
+      "id": "3efc893b-3e6a-437e-860f-e0097a59653a",
+      "name": "Suno v6.1-wild",
+      "model_creator": {
+        "id": "30bf1911-2cd9-4bce-a179-009b174196fc",
+        "name": "Suno"
+      },
+      "elo": 1092,
+      "ci_95": 21
     },
     {
       "id": "d4c9256e-4c47-46a8-ae2f-7f4b9f1ec8c5",
@@ -39,7 +59,7 @@
         "id": "129097a7-4b31-4f07-9482-91fb1814f1d0",
         "name": "Mureka"
       },
-      "elo": 1082,
+      "elo": 1080,
       "ci_95": 18
     },
     {
@@ -49,12 +69,22 @@
         "id": "129097a7-4b31-4f07-9482-91fb1814f1d0",
         "name": "Mureka"
       },
-      "elo": 1078,
+      "elo": 1077,
       "ci_95": 18
     },
     {
       "id": "82bc3b6a-ff83-416d-b32f-7bd6824ff376",
       "name": "Lyria 3 Pro",
+      "model_creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "elo": 1074,
+      "ci_95": 18
+    },
+    {
+      "id": "0fc68799-de19-4991-a482-315ab880803f",
+      "name": "Lyria 3.5",
       "model_creator": {
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
@@ -69,18 +99,8 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 1071,
-      "ci_95": 23
-    },
-    {
-      "id": "0fc68799-de19-4991-a482-315ab880803f",
-      "name": "Lyria 3.5",
-      "model_creator": {
-        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
-        "name": "Google"
-      },
-      "elo": 1069,
-      "ci_95": 18
+      "elo": 1070,
+      "ci_95": 22
     },
     {
       "id": "b5b7f9d3-85d4-47dc-9213-fe09c1ea5da1",
@@ -99,7 +119,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1009,
+      "elo": 1011,
       "ci_95": 18
     },
     {
@@ -119,7 +139,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 1002,
+      "elo": 1003,
       "ci_95": 18
     },
     {
@@ -139,7 +159,7 @@
         "id": "8d057760-0a8b-460a-9625-6dd261bb325c",
         "name": "ElevenLabs"
       },
-      "elo": 1000,
+      "elo": 999,
       "ci_95": 18
     },
     {
@@ -149,7 +169,7 @@
         "id": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
         "name": "MiniMax"
       },
-      "elo": 999,
+      "elo": 998,
       "ci_95": 18
     },
     {
@@ -169,7 +189,7 @@
         "id": "e988202c-0f2c-403d-8a90-a7df00a5ce81",
         "name": "Sonauto"
       },
-      "elo": 986,
+      "elo": 985,
       "ci_95": 18
     },
     {
@@ -179,8 +199,8 @@
         "id": "fae49f90-2280-46b0-b364-40d25eb84564",
         "name": "Stability.ai"
       },
-      "elo": 982,
-      "ci_95": 19
+      "elo": 981,
+      "ci_95": 18
     },
     {
       "id": "6f30f5fd-e9f4-477a-8063-c4a4adf39e61",
@@ -189,8 +209,8 @@
         "id": "fae49f90-2280-46b0-b364-40d25eb84564",
         "name": "Stability.ai"
       },
-      "elo": 941,
-      "ci_95": 19
+      "elo": 939,
+      "ci_95": 18
     },
     {
       "id": "0c50f506-2c22-41b0-887c-5dbbcf20cb25",
@@ -199,7 +219,7 @@
         "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
         "name": "Google"
       },
-      "elo": 920,
+      "elo": 917,
       "ci_95": 19
     },
     {
