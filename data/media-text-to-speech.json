@@ -1,7 +1,18 @@
 {
-  "fetched_at": "2026-12-29T03:28:58.781Z",
+  "fetched_at": "2026-12-30T01:46:17.460Z",
   "tier": "free",
   "data": [
+    {
+      "id": "0a659c99-8394-41ba-bb75-e7f6f633266f",
+      "name": "Qwen-Audio-4-TTS",
+      "slug": "qwen-audio-4-tts-provider-voice",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "elo": 1370,
+      "ci_95": 18
+    },
     {
       "id": "7c372343-eb8f-48dd-b6a7-006cb3e7aa5d",
       "name": "Qwen-Audio-3.1-TTS-Plus",

@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-29T03:29:00.292Z",
+  "generated_at": "2026-12-30T01:46:19.081Z",
   "events": [
+    {
+      "date": "2026-12-30",
+      "type": "price",
+      "model": {
+        "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+        "name": "Ling 3.3 Flash",
+        "slug": "ling-3-3-flash",
+        "creator": "InclusionAI",
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-30"
+      },
+      "metric": "priceIn",
+      "from": null,
+      "to": 0.35
+    },
+    {
+      "date": "2026-12-30",
+      "type": "price",
+      "model": {
+        "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+        "name": "Ling 3.3 Flash",
+        "slug": "ling-3-3-flash",
+        "creator": "InclusionAI",
+        "first_seen": "2026-12-26",
+        "last_seen": "2026-12-30"
+      },
+      "metric": "priceOut",
+      "from": null,
+      "to": 1.4
+    },
     {
       "date": "2026-12-29",
       "type": "added",
