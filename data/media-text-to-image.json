@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T01:46:17.460Z",
+  "fetched_at": "2026-12-31T01:30:17.508Z",
   "tier": "free",
   "data": [
     {
@@ -78,6 +78,17 @@
       },
       "elo": 1200,
       "ci_95": 11
+    },
+    {
+      "id": "f6dad9d5-eeb6-4e3d-8e7c-d772727e9d29",
+      "name": "Qwen-Image-3.5",
+      "slug": "qwen-image-3-5",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "elo": 1190,
+      "ci_95": 12
     },
     {
       "id": "b1eb02af-fec7-482b-b73c-bd17387b5a0f",
