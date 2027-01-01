@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T01:30:17.508Z",
+  "fetched_at": "2027-01-01T01:47:50.000Z",
   "tier": "free",
   "data": [
     {
@@ -296,7 +296,7 @@
       "slug": "grok-voice-3-0",
       "model_creator": {
         "id": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
-        "name": "SpaceXAI"
+        "name": "SpaceX"
       },
       "bba_score": 0.985,
       "fdb_score": 0.97,
@@ -697,6 +697,18 @@
       "bba_score": 0.991,
       "fdb_score": null,
       "tau_voice_score": 0.884
+    },
+    {
+      "id": "8abda6ad-7863-59b2-9f79-90de179e0635",
+      "name": "Qwen Audio 4 Live (alpha)",
+      "slug": "qwen-audio-4-live-alpha",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "bba_score": 0.992,
+      "fdb_score": null,
+      "tau_voice_score": 0.896
     }
   ]
 }

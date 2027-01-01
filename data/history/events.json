@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-31T01:30:18.896Z",
+  "generated_at": "2027-01-01T01:47:52.259Z",
   "events": [
+    {
+      "date": "2027-01-01",
+      "type": "added",
+      "model": {
+        "id": "7b62153e-a8ed-46cc-b630-e48f8ea6cc67",
+        "name": "Grok 5 (High)",
+        "slug": "grok-5-high",
+        "creator": "SpaceX",
+        "first_seen": "2027-01-01",
+        "last_seen": "2027-01-01"
+      },
+      "intelligence": 60
+    },
+    {
+      "date": "2027-01-01",
+      "type": "added",
+      "model": {
+        "id": "c13a93ac-6049-4e35-88bb-82eab56800c3",
+        "name": "Grok 5 (Low)",
+        "slug": "grok-5-low",
+        "creator": "SpaceX",
+        "first_seen": "2027-01-01",
+        "last_seen": "2027-01-01"
+      },
+      "intelligence": 48
+    },
+    {
+      "date": "2027-01-01",
+      "type": "added",
+      "model": {
+        "id": "bdf5e5d1-4b0b-4324-b7af-b72549b1fd27",
+        "name": "Grok 5 (Max)",
+        "slug": "grok-5",
+        "creator": "SpaceX",
+        "first_seen": "2027-01-01",
+        "last_seen": "2027-01-01"
+      },
+      "intelligence": 60
+    },
+    {
+      "date": "2027-01-01",
+      "type": "added",
+      "model": {
+        "id": "a765ad9c-d5ad-401a-bfeb-23164f5e9d86",
+        "name": "Grok 5 (Medium)",
+        "slug": "grok-5-medium",
+        "creator": "SpaceX",
+        "first_seen": "2027-01-01",
+        "last_seen": "2027-01-01"
+      },
+      "intelligence": 57
+    },
     {
       "date": "2026-12-31",
       "type": "added",

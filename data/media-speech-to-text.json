@@ -1,16 +1,7 @@
 {
-  "fetched_at": "2026-12-31T01:30:17.508Z",
+  "fetched_at": "2027-01-01T01:47:50.000Z",
   "tier": "free",
   "data": [
-    {
-      "id": "26403f98-fe1f-43ab-b1cd-0200269f0d96",
-      "name": "Raon Speech",
-      "model_creator": {
-        "id": "bf5e5871-bb86-4c30-8485-681169debc31",
-        "name": "Krafton"
-      },
-      "aa_wer_index": 0.0585
-    },
     {
       "id": "88ba5688-920d-411d-a341-5f21d27ead16",
       "name": "Solaria-1, Gladia",
@@ -75,15 +66,6 @@
       "aa_wer_index": 0.0505
     },
     {
-      "id": "eb4301fe-da04-41f3-87e1-bf807e95cd93",
-      "name": "Parakeet RNNT 1.1B, NVIDIA",
-      "model_creator": {
-        "id": "0c303112-430d-4367-a484-51defaa2e166",
-        "name": "NVIDIA"
-      },
-      "aa_wer_index": 0.0539
-    },
-    {
       "id": "a61e9ed6-2089-46ec-8514-63581e540189",
       "name": "Parakeet TDT 0.6B V2, NVIDIA",
       "model_creator": {
@@ -115,7 +97,7 @@
       "name": "Grok Voice Transcribe 2.0",
       "model_creator": {
         "id": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
-        "name": "SpaceXAI"
+        "name": "SpaceX"
       },
       "aa_wer_index": 0.0223
     },
@@ -127,15 +109,6 @@
         "name": "Google"
       },
       "aa_wer_index": 0.0274
-    },
-    {
-      "id": "baecc05e-83d2-489d-8f23-e139dd22f88b",
-      "name": "Fun-Realtime-ASR-preview",
-      "model_creator": {
-        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
-        "name": "Alibaba"
-      },
-      "aa_wer_index": 0.0167
     },
     {
       "id": "41202839-17f1-44b8-81f5-232e825746f1",
@@ -154,6 +127,24 @@
         "name": "Speechmatics"
       },
       "aa_wer_index": 0.0398
+    },
+    {
+      "id": "26403f98-fe1f-43ab-b1cd-0200269f0d96",
+      "name": "Raon Speech",
+      "model_creator": {
+        "id": "bf5e5871-bb86-4c30-8485-681169debc31",
+        "name": "Krafton"
+      },
+      "aa_wer_index": 0.0585
+    },
+    {
+      "id": "baecc05e-83d2-489d-8f23-e139dd22f88b",
+      "name": "Fun-Realtime-ASR-preview",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "aa_wer_index": 0.0167
     },
     {
       "id": "1becd7bb-dc7a-4f2d-8415-e8c02ffdebac",
@@ -183,15 +174,6 @@
       "aa_wer_index": null
     },
     {
-      "id": "e95f995b-c4d9-494b-9398-4cf64e3567b0",
-      "name": "Qwen3 ASR 1.7B",
-      "model_creator": {
-        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
-        "name": "Alibaba"
-      },
-      "aa_wer_index": null
-    },
-    {
       "id": "92149d99-58d9-4b93-8f78-d713ebcb9258",
       "name": "Universal, AssemblyAI",
       "model_creator": {
@@ -210,15 +192,6 @@
       "aa_wer_index": 0.0342
     },
     {
-      "id": "c63b5a19-70ff-4e86-a506-562b87486bc2",
-      "name": "Voxtral Mini Transcribe, Mistral",
-      "model_creator": {
-        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
-        "name": "Mistral"
-      },
-      "aa_wer_index": 0.0369
-    },
-    {
       "id": "0836780c-8853-44b4-837c-deb52e5f7d3a",
       "name": "Gemini 3.1 Pro Preview (Low)",
       "model_creator": {
@@ -228,6 +201,15 @@
       "aa_wer_index": 0.0347
     },
     {
+      "id": "c63b5a19-70ff-4e86-a506-562b87486bc2",
+      "name": "Voxtral Mini Transcribe, Mistral",
+      "model_creator": {
+        "id": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
+        "name": "Mistral"
+      },
+      "aa_wer_index": 0.0369
+    },
+    {
       "id": "5a86207e-e78f-48ba-bad4-894caded7b99",
       "name": "Mistral Voxtral Small",
       "model_creator": {
@@ -235,15 +217,6 @@
         "name": "Mistral"
       },
       "aa_wer_index": 0.0269
-    },
-    {
-      "id": "d19f07f9-8a59-4e7b-80db-22f02830965c",
-      "name": "Qwen3 ASR 0.6B",
-      "model_creator": {
-        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
-        "name": "Alibaba"
-      },
-      "aa_wer_index": null
     },
     {
       "id": "d9d4af2c-567f-4ce5-b52c-b6f6ec96c4f5",
@@ -282,24 +255,6 @@
       "aa_wer_index": 0.0211
     },
     {
-      "id": "3a525d2a-dabf-494c-bc60-9c4bf6924207",
-      "name": "Gemma 4 12B, Google",
-      "model_creator": {
-        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
-        "name": "Google"
-      },
-      "aa_wer_index": 0.085
-    },
-    {
-      "id": "2f113779-7b7e-4f20-9a00-1605af5c71c8",
-      "name": "Qwen3 Omni, Alibaba",
-      "model_creator": {
-        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
-        "name": "Alibaba"
-      },
-      "aa_wer_index": 0.1051
-    },
-    {
       "id": "087013a3-3e75-4c4f-b31d-170628834d54",
       "name": "Whisper Large v3 Turbo, OpenAI",
       "model_creator": {
@@ -318,15 +273,6 @@
       "aa_wer_index": 0.0666
     },
     {
-      "id": "5562b407-12f3-4392-9f78-801d33be65b1",
-      "name": "Cohere Transcribe",
-      "model_creator": {
-        "id": "671d3708-c407-4b8f-b350-f728e4689d26",
-        "name": "Cohere"
-      },
-      "aa_wer_index": 0.0452
-    },
-    {
       "id": "6ff63323-a01b-4ecf-983c-3d0da4855461",
       "name": "Smallest AI Pulse",
       "model_creator": {
@@ -343,6 +289,33 @@
         "name": "Microsoft AI"
       },
       "aa_wer_index": 0.0229
+    },
+    {
+      "id": "3a525d2a-dabf-494c-bc60-9c4bf6924207",
+      "name": "Gemma 4 12B, Google",
+      "model_creator": {
+        "id": "faddc6d9-2c14-445f-9b28-56726f59c793",
+        "name": "Google"
+      },
+      "aa_wer_index": 0.085
+    },
+    {
+      "id": "2f113779-7b7e-4f20-9a00-1605af5c71c8",
+      "name": "Qwen3 Omni, Alibaba",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "aa_wer_index": 0.1051
+    },
+    {
+      "id": "5562b407-12f3-4392-9f78-801d33be65b1",
+      "name": "Cohere Transcribe",
+      "model_creator": {
+        "id": "671d3708-c407-4b8f-b350-f728e4689d26",
+        "name": "Cohere"
+      },
+      "aa_wer_index": 0.0452
     },
     {
       "id": "484244d8-0d89-48c2-8f6d-9be27093bf9a",
@@ -408,15 +381,6 @@
       "aa_wer_index": 0.0333
     },
     {
-      "id": "aa357afd-030d-4c20-98ab-b58d5619c0f8",
-      "name": "Canary Qwen 2.5B, NVIDIA",
-      "model_creator": {
-        "id": "0c303112-430d-4367-a484-51defaa2e166",
-        "name": "NVIDIA"
-      },
-      "aa_wer_index": 0.0416
-    },
-    {
       "id": "bd9b97ab-6643-4d85-b7eb-04cba9f07b60",
       "name": "Amazon Transcribe",
       "model_creator": {
@@ -444,15 +408,6 @@
       "aa_wer_index": 0.0585
     },
     {
-      "id": "3a1bf554-7807-47cf-8708-ceb0de2b1b49",
-      "name": "Qwen3 ASR Flash, Alibaba",
-      "model_creator": {
-        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
-        "name": "Alibaba"
-      },
-      "aa_wer_index": 0.0394
-    },
-    {
       "id": "dc693d5d-3d87-40fa-935c-5dc99e741932",
       "name": "Solaria-3, Gladia",
       "model_creator": {
@@ -462,6 +417,15 @@
       "aa_wer_index": 0.0315
     },
     {
+      "id": "aa357afd-030d-4c20-98ab-b58d5619c0f8",
+      "name": "Canary Qwen 2.5B, NVIDIA",
+      "model_creator": {
+        "id": "0c303112-430d-4367-a484-51defaa2e166",
+        "name": "NVIDIA"
+      },
+      "aa_wer_index": 0.0416
+    },
+    {
       "id": "4b9dafcd-ea65-4c83-a712-307307b3e410",
       "name": "Inkling (256K), Thinking Machines",
       "model_creator": {
@@ -469,24 +433,6 @@
         "name": "Thinking Machines"
       },
       "aa_wer_index": 0.0335
-    },
-    {
-      "id": "32c45c79-c546-4df6-909e-a02421799668",
-      "name": "Parakeet TDT 0.6B V3, NVIDIA",
-      "model_creator": {
-        "id": "0c303112-430d-4367-a484-51defaa2e166",
-        "name": "NVIDIA"
-      },
-      "aa_wer_index": 0.0448
-    },
-    {
-      "id": "4810d50c-9471-43f2-a53c-e68f496e24dd",
-      "name": "Whisper Large v3, OpenAI",
-      "model_creator": {
-        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
-        "name": "OpenAI"
-      },
-      "aa_wer_index": 0.0393
     },
     {
       "id": "fcbcc38c-3aa2-4f95-8cbc-7d6d8547ac2a",
@@ -507,13 +453,22 @@
       "aa_wer_index": 0.0254
     },
     {
+      "id": "32c45c79-c546-4df6-909e-a02421799668",
+      "name": "Parakeet TDT 0.6B V3, NVIDIA",
+      "model_creator": {
+        "id": "0c303112-430d-4367-a484-51defaa2e166",
+        "name": "NVIDIA"
+      },
+      "aa_wer_index": 0.0448
+    },
+    {
       "id": "bd9f32b5-fa42-4b12-8749-3a2c7a711cb5",
       "name": "StepAudio 3 ASR",
       "model_creator": {
         "id": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
         "name": "StepFun"
       },
-      "aa_wer_index": 0.0246
+      "aa_wer_index": 0.016
     },
     {
       "id": "e47da9de-0d9f-4002-a04b-c684b3c1bf49",
@@ -521,15 +476,6 @@
       "model_creator": {
         "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
         "name": "OpenAI"
-      },
-      "aa_wer_index": null
-    },
-    {
-      "id": "03376727-6db2-4121-8e63-d242221dc439",
-      "name": "Distil-Whisper Large v2, Hugging Face",
-      "model_creator": {
-        "id": "7bb099e1-27a2-4f60-afd3-13eb1ec1ba6f",
-        "name": "Hugging Face"
       },
       "aa_wer_index": null
     },
@@ -741,6 +687,24 @@
       "aa_wer_index": 0.0196
     },
     {
+      "id": "4ddb4be1-4a1c-4c0e-8a51-3f1f6f0a9b21",
+      "name": "Whisper Tiny, OpenAI",
+      "model_creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI"
+      },
+      "aa_wer_index": 0.111
+    },
+    {
+      "id": "4ddb4be1-4a1c-4c0e-8a51-3f1f6f0a9b22",
+      "name": "Whisper Base, OpenAI",
+      "model_creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI"
+      },
+      "aa_wer_index": 0.0814
+    },
+    {
       "id": "85f93803-e829-4f04-b453-e20fd604d9ed",
       "name": "Seed ASR 2.5",
       "model_creator": {
@@ -748,6 +712,51 @@
         "name": "ByteDance Seed"
       },
       "aa_wer_index": 0.0159
+    },
+    {
+      "id": "f5f4970e-a2e8-442d-a28d-7999dfdfdfc7",
+      "name": "Cohere Transcribe 2 Nano",
+      "model_creator": {
+        "id": "671d3708-c407-4b8f-b350-f728e4689d26",
+        "name": "Cohere"
+      },
+      "aa_wer_index": 0.028
+    },
+    {
+      "id": "5b61b73e-5507-4648-b513-e583b5da4977",
+      "name": "TinyASR",
+      "model_creator": {
+        "id": "ad1dca0c-332f-4cca-b773-d1adda814140",
+        "name": "Telegram"
+      },
+      "aa_wer_index": 0.0727
+    },
+    {
+      "id": "a26c7131-b4c7-4275-a5ff-940b73d36820",
+      "name": "Qwen-Audio-4-ASR",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "aa_wer_index": 0.0158
+    },
+    {
+      "id": "4ddb4be1-4a1c-4c0e-8a51-3f1f6f0a9b25",
+      "name": "Granite Speech 5.0 470M TurboCTC, IBM",
+      "model_creator": {
+        "id": "512ef1e4-e02e-4532-a5f2-d11a40962498",
+        "name": "IBM"
+      },
+      "aa_wer_index": 0.051
+    },
+    {
+      "id": "4ddb4be1-4a1c-4c0e-8a51-3f1f6f0a9c21",
+      "name": "Canary 1B v2, NVIDIA",
+      "model_creator": {
+        "id": "0c303112-430d-4367-a484-51defaa2e166",
+        "name": "NVIDIA"
+      },
+      "aa_wer_index": 0.0496
     },
     {
       "id": "941d4511-345a-400a-bef3-03222f27a6f8",
@@ -759,13 +768,85 @@
       "aa_wer_index": 0.0229
     },
     {
-      "id": "f5f4970e-a2e8-442d-a28d-7999dfdfdfc7",
-      "name": "Cohere Transcribe 2 Nano",
+      "id": "f3f004d0-2a6f-46ed-ae2f-0701c57b92cc",
+      "name": "Whisper Small, OpenAI",
       "model_creator": {
-        "id": "671d3708-c407-4b8f-b350-f728e4689d26",
-        "name": "Cohere"
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI"
       },
-      "aa_wer_index": 0.028
+      "aa_wer_index": 0.0556
+    },
+    {
+      "id": "5d645284-4bf5-43bf-990c-829a3d4a52fa",
+      "name": "Whisper Medium, OpenAI",
+      "model_creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI"
+      },
+      "aa_wer_index": 0.048
+    },
+    {
+      "id": "4ddb4be1-4a1c-4c0e-8a51-3f1f6f0a9c23",
+      "name": "VibeVoice ASR, Microsoft",
+      "model_creator": {
+        "id": "ef5ce458-9986-4652-915a-e31fac5506b0",
+        "name": "Microsoft"
+      },
+      "aa_wer_index": 0.033
+    },
+    {
+      "id": "e95f995b-c4d9-494b-9398-4cf64e3567b0",
+      "name": "Qwen3 ASR 1.7B",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "aa_wer_index": 0.0333
+    },
+    {
+      "id": "eb4301fe-da04-41f3-87e1-bf807e95cd93",
+      "name": "Parakeet RNNT 1.1B, NVIDIA",
+      "model_creator": {
+        "id": "0c303112-430d-4367-a484-51defaa2e166",
+        "name": "NVIDIA"
+      },
+      "aa_wer_index": 0.0539
+    },
+    {
+      "id": "d19f07f9-8a59-4e7b-80db-22f02830965c",
+      "name": "Qwen3 ASR 0.6B",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "aa_wer_index": 0.0444
+    },
+    {
+      "id": "3a1bf554-7807-47cf-8708-ceb0de2b1b49",
+      "name": "Qwen3 ASR Flash, Alibaba",
+      "model_creator": {
+        "id": "d874d370-74d3-4fa0-ba00-5272f92f946b",
+        "name": "Alibaba"
+      },
+      "aa_wer_index": 0.0394
+    },
+    {
+      "id": "4810d50c-9471-43f2-a53c-e68f496e24dd",
+      "name": "Whisper Large v3, OpenAI",
+      "model_creator": {
+        "id": "e67e56e3-15cd-43db-b679-da4660a69f41",
+        "name": "OpenAI"
+      },
+      "aa_wer_index": 0.0393
+    },
+    {
+      "id": "03376727-6db2-4121-8e63-d242221dc439",
+      "name": "Distil-Whisper Large v2, Hugging Face",
+      "model_creator": {
+        "id": "7bb099e1-27a2-4f60-afd3-13eb1ec1ba6f",
+        "name": "Hugging Face"
+      },
+      "aa_wer_index": null
     }
   ]
 }
